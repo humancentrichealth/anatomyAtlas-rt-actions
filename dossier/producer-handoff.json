@@ -1,0 +1,972 @@
+{
+  "copyright": "Copyright (c) 2026 Timothy Charles Holborn",
+  "license": "CC BY-NC-ND 4.0",
+  "licenseIri": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "schema": "qualia.anatomy.producer-handoff/v1",
+  "job": "RT-ACTIONS",
+  "assetId": "urn:qualia:anatomy:medical-atlas:runtime:adult-reference:typed-vibescript-selective-surface-highlight-cutaway-and-literature-query-action-envelope-skl2:r2",
+  "producer": "w68-p5-rt-actions-vibescript",
+  "candidateRun": "canonical",
+  "geometryAttempt": "attempt-b",
+  "hmc": {
+    "path": "C:/github/synth/production/anatomy-wave68/rt-actions-vibescript-r2/canonical/typed-vibescript-selective-surface-highlight-cutaway-and-literature-query-action-envelope-skl2.hmc",
+    "sha256": "9d9e57aa95b3043815df4f36f293ac48663196a81b67cf227c7d6058dc2d5576",
+    "bytes": 3630735
+  },
+  "candidateMember": "outputs/typed-vibescript-selective-surface-highlight-cutaway-and-literature-query-action-envelope-skl2.10d",
+  "reopenMatch": true,
+  "meshTriangleCount": 13312,
+  "sections": {
+    "coronal-selective-bronchial-accent-oblique": {
+      "scope": "bronchus",
+      "roster": "coronal-selective-bronchial-accent",
+      "plane": [
+        0.0,
+        0.19611613513818402,
+        0.9805806756909201,
+        -0.011766968108291042
+      ],
+      "label": "Right superior lobar bronchus, 11.31\u00b0 coronal-oblique",
+      "reason": "Rule 9d companion. Exact Z = 12 mm crosses the open lobar sleeve on an oblique axis and yields no native lumen cap. This slight rotation isolates a closed local lumen across the same bronchial shaft.",
+      "angleFromPrescribedDegrees": 11.309932474020215,
+      "coordinateOffsetM": 0.011766968108291042,
+      "source": {
+        "path": "C:/github/synth/production/anatomy-wave68/rt-actions-vibescript-r2/attempt-b/fields/bronchus/export/bronchus-section-source.10d",
+        "sha256": "d39d714af9befefef49c5d7120fe33d4da32ed0f8507c9fd229e4f9a24479635",
+        "bytes": 199936
+      },
+      "descriptor": {
+        "path": "C:/github/synth/production/anatomy-wave68/rt-actions-vibescript-r2/attempt-b/typed-descriptors-b/export/sections/coronal-selective-bronchial-accent-oblique.json",
+        "sha256": "587c578f1de0118c2965326cc930506a156f8ae030b537d0b1ca09a71405bcae",
+        "bytes": 1296
+      },
+      "pickGroups": {
+        "0": "urn:qualia:anatomy:medical-atlas:runtime:adult-reference:typed-vibescript-selective-surface-highlight-cutaway-and-literature-query-action-envelope-skl2:r2#bronchus-action-wall",
+        "1": "urn:qualia:anatomy:medical-atlas:runtime:adult-reference:typed-vibescript-selective-surface-highlight-cutaway-and-literature-query-action-envelope-skl2:r2#bronchus-action-wall",
+        "2": "urn:qualia:anatomy:medical-atlas:runtime:adult-reference:typed-vibescript-selective-surface-highlight-cutaway-and-literature-query-action-envelope-skl2:r2#superior-lobar-bronchial-action-lumen"
+      },
+      "wallTriangles": 2986,
+      "lumenTriangles": 4858,
+      "nativeContours": {
+        "bronchus": [
+          {
+            "enclosedPositiveContour": false,
+            "areaM2": 0.00014416329054531347,
+            "axes": [
+              0,
+              1
+            ],
+            "boundsM": [
+              [
+                -0.02600683,
+                -0.00750923
+              ],
+              [
+                -0.01401912,
+                0.00764276
+              ]
+            ],
+            "vertices": 154
+          },
+          {
+            "enclosedPositiveContour": true,
+            "areaM2": 9.563360500483532e-05,
+            "axes": [
+              0,
+              1
+            ],
+            "boundsM": [
+              [
+                -0.02485225,
+                -0.00618187
+              ],
+              [
+                -0.01516977,
+                0.00625743
+              ]
+            ],
+            "vertices": 136
+          }
+        ],
+        "duct": []
+      }
+    },
+    "axial-compound-region-pick": {
+      "scope": "bronchus",
+      "roster": "axial-compound-region-pick",
+      "plane": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "label": "Exact axial compound accent, airway component",
+      "reason": "This exact Y = 0 plane intersects both regions. The same-coordinate bronchial source contributes the independently verified airway wall and lumen to the pair.",
+      "angleFromPrescribedDegrees": 0,
+      "coordinateOffsetM": 0,
+      "source": {
+        "path": "C:/github/synth/production/anatomy-wave68/rt-actions-vibescript-r2/attempt-b/fields/bronchus/export/bronchus-section-source.10d",
+        "sha256": "d39d714af9befefef49c5d7120fe33d4da32ed0f8507c9fd229e4f9a24479635",
+        "bytes": 199936
+      },
+      "descriptor": {
+        "path": "C:/github/synth/production/anatomy-wave68/rt-actions-vibescript-r2/attempt-b/typed-descriptors-b/export/sections/axial-compound-region-pick.json",
+        "sha256": "ce9047690acba5b00fa9b2af13ec9f84dff6c9b946acc93e0554ceefad757a5f",
+        "bytes": 1271
+      },
+      "pickGroups": {
+        "0": "urn:qualia:anatomy:medical-atlas:runtime:adult-reference:typed-vibescript-selective-surface-highlight-cutaway-and-literature-query-action-envelope-skl2:r2#bronchus-action-wall",
+        "1": "urn:qualia:anatomy:medical-atlas:runtime:adult-reference:typed-vibescript-selective-surface-highlight-cutaway-and-literature-query-action-envelope-skl2:r2#bronchus-action-wall",
+        "2": "urn:qualia:anatomy:medical-atlas:runtime:adult-reference:typed-vibescript-selective-surface-highlight-cutaway-and-literature-query-action-envelope-skl2:r2#superior-lobar-bronchial-action-lumen"
+      },
+      "wallTriangles": 2738,
+      "lumenTriangles": 4436,
+      "nativeContours": {
+        "bronchus": [
+          {
+            "enclosedPositiveContour": false,
+            "areaM2": 0.00014888470216205008,
+            "axes": [
+              0,
+              2
+            ],
+            "boundsM": [
+              [
+                -0.0260068,
+                0.00394821
+              ],
+              [
+                -0.01401911,
+                0.0199547
+              ]
+            ],
+            "vertices": 170
+          },
+          {
+            "enclosedPositiveContour": true,
+            "areaM2": 9.86210044137001e-05,
+            "axes": [
+              0,
+              2
+            ],
+            "boundsM": [
+              [
+                -0.02485228,
+                0.00540152
+              ],
+              [
+                -0.01516977,
+                0.01850314
+              ]
+            ],
+            "vertices": 148
+          }
+        ],
+        "duct": [
+          {
+            "enclosedPositiveContour": false,
+            "areaM2": 0.0005009671118924498,
+            "axes": [
+              0,
+              2
+            ],
+            "boundsM": [
+              [
+                0.01136068,
+                -0.02578216
+              ],
+              [
+                0.03655659,
+                -0.00122519
+              ]
+            ],
+            "vertices": 195
+          },
+          {
+            "enclosedPositiveContour": true,
+            "areaM2": 0.00022891176413960022,
+            "axes": [
+              0,
+              2
+            ],
+            "boundsM": [
+              [
+                0.01438797,
+                -0.0205163
+              ],
+              [
+                0.0347178,
+                -0.00632393
+              ]
+            ],
+            "vertices": 185
+          }
+        ]
+      }
+    },
+    "axial-duct-companion": {
+      "scope": "duct",
+      "roster": "axial-compound-region-pick",
+      "plane": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "label": "Exact axial compound accent, ductal component",
+      "reason": "The registered duct source contributes independently verified ductal wall and lumen at the same exact Y = 0 plane.",
+      "angleFromPrescribedDegrees": 0,
+      "coordinateOffsetM": 0,
+      "source": {
+        "path": "C:/github/synth/production/anatomy-wave68/rt-actions-vibescript-r2/attempt-b/fields/duct/export/duct-section-source.10d",
+        "sha256": "a42662cc68ea969a4ce2b39ca511eb4dbdffd652de4a51d8b7731a9af1ea8c8d",
+        "bytes": 264064
+      },
+      "descriptor": {
+        "path": "C:/github/synth/production/anatomy-wave68/rt-actions-vibescript-r2/attempt-b/typed-descriptors-b/export/sections/axial-duct-companion.json",
+        "sha256": "09748b9ee4be1b1f0d38387a9fd7ced9f73608b483fdc7f741c01fee88651ce4",
+        "bytes": 1263
+      },
+      "pickGroups": {
+        "0": "urn:qualia:anatomy:medical-atlas:runtime:adult-reference:typed-vibescript-selective-surface-highlight-cutaway-and-literature-query-action-envelope-skl2:r2#duct-action-wall",
+        "1": "urn:qualia:anatomy:medical-atlas:runtime:adult-reference:typed-vibescript-selective-surface-highlight-cutaway-and-literature-query-action-envelope-skl2:r2#duct-action-wall",
+        "2": "urn:qualia:anatomy:medical-atlas:runtime:adult-reference:typed-vibescript-selective-surface-highlight-cutaway-and-literature-query-action-envelope-skl2:r2#hepatopancreatic-ductal-action-lumen"
+      },
+      "wallTriangles": 4420,
+      "lumenTriangles": 3460,
+      "nativeContours": {
+        "bronchus": [
+          {
+            "enclosedPositiveContour": false,
+            "areaM2": 0.00014888470216205008,
+            "axes": [
+              0,
+              2
+            ],
+            "boundsM": [
+              [
+                -0.0260068,
+                0.00394821
+              ],
+              [
+                -0.01401911,
+                0.0199547
+              ]
+            ],
+            "vertices": 170
+          },
+          {
+            "enclosedPositiveContour": true,
+            "areaM2": 9.86210044137001e-05,
+            "axes": [
+              0,
+              2
+            ],
+            "boundsM": [
+              [
+                -0.02485228,
+                0.00540152
+              ],
+              [
+                -0.01516977,
+                0.01850314
+              ]
+            ],
+            "vertices": 148
+          }
+        ],
+        "duct": [
+          {
+            "enclosedPositiveContour": false,
+            "areaM2": 0.0005009671118924498,
+            "axes": [
+              0,
+              2
+            ],
+            "boundsM": [
+              [
+                0.01136068,
+                -0.02578216
+              ],
+              [
+                0.03655659,
+                -0.00122519
+              ]
+            ],
+            "vertices": 195
+          },
+          {
+            "enclosedPositiveContour": true,
+            "areaM2": 0.00022891176413960022,
+            "axes": [
+              0,
+              2
+            ],
+            "boundsM": [
+              [
+                0.01438797,
+                -0.0205163
+              ],
+              [
+                0.0347178,
+                -0.00632393
+              ]
+            ],
+            "vertices": 185
+          }
+        ]
+      }
+    },
+    "sagittal-action-target": {
+      "scope": "duct",
+      "roster": "sagittal-action-target",
+      "plane": [
+        1,
+        0,
+        0,
+        -0.021
+      ],
+      "label": "Sagittal ampullary common-channel target",
+      "reason": "The prescribed sagittal plane is placed at X = 21 mm in the duct teaching frame and excludes the airway component.",
+      "angleFromPrescribedDegrees": 0,
+      "coordinateOffsetM": 0.021,
+      "source": {
+        "path": "C:/github/synth/production/anatomy-wave68/rt-actions-vibescript-r2/attempt-b/fields/duct/export/duct-section-source.10d",
+        "sha256": "a42662cc68ea969a4ce2b39ca511eb4dbdffd652de4a51d8b7731a9af1ea8c8d",
+        "bytes": 264064
+      },
+      "descriptor": {
+        "path": "C:/github/synth/production/anatomy-wave68/rt-actions-vibescript-r2/attempt-b/typed-descriptors-b/export/sections/sagittal-action-target.json",
+        "sha256": "9b2e8c56b723f3682277bd13de4df2c8ca97fee121d82d3d497628ab245e00c2",
+        "bytes": 1265
+      },
+      "pickGroups": {
+        "0": "urn:qualia:anatomy:medical-atlas:runtime:adult-reference:typed-vibescript-selective-surface-highlight-cutaway-and-literature-query-action-envelope-skl2:r2#duct-action-wall",
+        "1": "urn:qualia:anatomy:medical-atlas:runtime:adult-reference:typed-vibescript-selective-surface-highlight-cutaway-and-literature-query-action-envelope-skl2:r2#duct-action-wall",
+        "2": "urn:qualia:anatomy:medical-atlas:runtime:adult-reference:typed-vibescript-selective-surface-highlight-cutaway-and-literature-query-action-envelope-skl2:r2#hepatopancreatic-ductal-action-lumen"
+      },
+      "wallTriangles": 5464,
+      "lumenTriangles": 2564,
+      "nativeContours": {
+        "bronchus": [],
+        "duct": [
+          {
+            "enclosedPositiveContour": false,
+            "areaM2": 0.00040878811268684986,
+            "axes": [
+              1,
+              2
+            ],
+            "boundsM": [
+              [
+                -0.00686786,
+                -0.02529045
+              ],
+              [
+                0.01555657,
+                -0.00134162
+              ]
+            ],
+            "vertices": 185
+          },
+          {
+            "enclosedPositiveContour": true,
+            "areaM2": 0.00013303174479705,
+            "axes": [
+              1,
+              2
+            ],
+            "boundsM": [
+              [
+                -0.0046372,
+                -0.02005869
+              ],
+              [
+                0.00832032,
+                -0.00638547
+              ]
+            ],
+            "vertices": 168
+          }
+        ]
+      }
+    }
+  },
+  "scope": "Executable reference engineering fixture, no clinical decision or deployment authority",
+  "typedActionCases": 28,
+  "offlineEvidenceQueries": 2,
+  "observations": [
+    "Both local surfaces trace admitted prior anatomy. The paired scene preserves exactly registered same-coordinate sources. Distal ampullary analytical crop was thickened in attempt B after the earlier signed field leaked across a sampled end margin.",
+    "The exact coronal wall-only control and an isolated 11.31\u00b0 verified bronchial companion are both retained. The exact compound Y = 0 state applies two independent descriptor ranges. The sagittal plane shows the true ampullary contour.",
+    "Pinned Vibe VM checker, interpreter and bytecode ran the typed action state machine. Invalid argument primitive checks are host-side. Both evaluator results agreed for every approved and rejected request.",
+    "The trusted fixture host verified Ed25519 and ML-DSA-87 signatures before passing a consent result to the typed VM. Invalid scope, wrong side/stage/revision, denied signatures, tamper, expiry and revocation preserved the existing render state without issuing literature requests.",
+    "The action host applied selected buffers to actual native section-index ranges, verified unchanged unselected and background bytes, and restored both sections after reset. The contour-derived companion illustrates those exact geometry contours and selected states.",
+    "Both literature lookups actually ran in the pinned Synth SPARQL CLI over the local Q42 vault. Each returned two fixed, evidence-grounded primary-study rows. No query was sent for rejected or unadmitted subjects."
+  ],
+  "openScope": [
+    "The native paired frame places the adult right superior lobar bronchus segment and a medial hepatopancreatic common-channel crop side by side for teaching. Positions are independent display transforms rather than whole-body spatial registration.",
+    "The bronchial surface follows the earlier right superior lobar profile with 1.15 mm modeled wall thickness and open preparation ends. The ampullary crop follows the admitted Wave 65 major-channel profiles, stops before the divergent ducts, and uses analytically closed terminal boundaries.",
+    "The precise coronal parent at Z = 12 mm intersects the bronchial wall but its indexed section class returns no enclosed lumen because the cut follows the open sleeve too closely. The named 11.309932\u00b0 coronal-oblique companion preserves an actual local lumen. The original exact control is retained.",
+    "The native axial comparison uses two same-frame local fields at the identical plane Y = 0. The pair supplies separate wall and lumen pick groups. The action host applies selective material overrides only to the exact native descriptor index intervals.",
+    "Only synthetic public teaching context was exercised. A separate test host verifies signed consent fixtures before creating trusted VibeScript request context. Production Sanctuary custody, live clinical role verification, real records, and standard visitor deployment are outside this candidate.",
+    "Offline literature queries use two fixed scope templates and pinned primary-source summaries in a separate Q42 vault. Evidence lookup supplies citations and reported anatomical variation without diagnosis, treatment, or clinical inference."
+  ],
+  "artifacts": [
+    {
+      "path": "C:/github/anatomy/working/medical-atlas/production-wave-27/evidence/supporting/anatomy-wave26/resp-lungs/right-superior-lobar-bronchus/r2/dist/right-superior-lobar-bronchus.hmc",
+      "sha256": "ea21ce5826ea93bc4d67653aa39eaf43db0b1c143795328c70623fba1aa0f3b4"
+    },
+    {
+      "path": "C:/github/ontology/biomedical/FMA/fma.q42",
+      "sha256": "8079aa91db8d48176ad6e5f08c445c236343020463ccc77d0160b6309d4967e6"
+    },
+    {
+      "path": "C:/github/ontology/biomedical/uberon/uberon.q42",
+      "sha256": "bad192b68fc8db8ee60a1a11b287985118f1c21b5ca1a1e15f2b29a015679435"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave26/resp-lungs/right-superior-lobar-bronchus/r2/src/superior-lobar.vibe",
+      "sha256": "56e13c46526b03a960f4169635c2fd1c970dbe70ca7fe6557c744352e286cd5d"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/var-biliary-pancreatic-r2/author.py",
+      "sha256": "709aaebbd805f8f2785e35003f38d7aa7baeb3b5c57867d6de99597314ec1de4"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/var-biliary-pancreatic-r2/canonical/adult-hepatopancreatic-ampulla-of-vater-cystic-duct-and-pancreatic-divisum-variant-lumens.hmc",
+      "sha256": "47c796f48b0d8d167ce721ffa835b90e19ba12973047efe72f1f3e364010b598"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave68/rt-actions-vibescript-r2/actions.template.vibe",
+      "sha256": "29a3bbd5267fbc4db5ed64acb380ee891fbd7b333d4e8e693b82a80b9aede177"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave68/rt-actions-vibescript-r2/attempt-a/typed-descriptors/export/sections/coronal-selective-bronchial-accent.json",
+      "sha256": "841b8222dc4b28c1ad319b17c06ce9edf005832065a05f228e3df3509a26af59"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave68/rt-actions-vibescript-r2/attempt-b/dissection/export/axial-compound-control.10d",
+      "sha256": "9cf2a34c0f719707c2e19ca9f6d738f216293d6ec1f8bb60299cc87278f30638"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave68/rt-actions-vibescript-r2/attempt-b/dissection/preview/front-view-assumed.png",
+      "sha256": "cb01ce46d1e98d26e04071f62850ea7cc19110fda0ebb70cf3d5fde1e679085b"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave68/rt-actions-vibescript-r2/attempt-b/dissection/preview/index.html",
+      "sha256": "ffc96656b757d46bb8c1ad73009d416a5a3faa553fb7d8d013097488a42a736c"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave68/rt-actions-vibescript-r2/attempt-b/dissection/preview/review-receipt.json",
+      "sha256": "2d9e1457f64df660e9030d274391235f49072c84d2b15bf3ea54f04ae3e7a9bc"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave68/rt-actions-vibescript-r2/attempt-b/dissection/preview/side-view-assumed.png",
+      "sha256": "938f6b3bea12e6ac32e2c6b982ebd4f966895bc7ffd4d94dd5f9fc9febb5753c"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave68/rt-actions-vibescript-r2/attempt-b/dissection/preview/three-quarter-view-assumed.png",
+      "sha256": "f0dbdbd4644310b05f32f7a94acbb546901d16c0ecbd27662645d8e4d5e76315"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave68/rt-actions-vibescript-r2/attempt-b/dissection/preview.log",
+      "sha256": "88aeb5ea964e00974ddba1fa023153793c746bd854f410ce945e31d747962665"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave68/rt-actions-vibescript-r2/attempt-b/dissection/produce.log",
+      "sha256": "839239413829b017fea06fb718c3c9376df7af648c052cdb472b5a80843ba8c5"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave68/rt-actions-vibescript-r2/attempt-b/dissection/source.vibe",
+      "sha256": "b025c2de42aa395c023dd0bdcd047c4ab41a9f76213aabcfe3d5480acf7a8516"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave68/rt-actions-vibescript-r2/attempt-b/fields/bronchus/export/bronchus-section-source.10d",
+      "sha256": "d39d714af9befefef49c5d7120fe33d4da32ed0f8507c9fd229e4f9a24479635"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave68/rt-actions-vibescript-r2/attempt-b/fields/bronchus/export/bronchus.sdfb",
+      "sha256": "e03dbf45fcaa48304ed2268f13817866f860b7e78a5e4a952bfdfa600dacf1c1"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave68/rt-actions-vibescript-r2/attempt-b/fields/bronchus/produce.log",
+      "sha256": "18e608a9f756c41eda9f832a75c7a68b11cac834409d1660d6811d66aab53945"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave68/rt-actions-vibescript-r2/attempt-b/fields/bronchus/source.vibe",
+      "sha256": "adf2165bc7130fdee76bdbe35a7159aef6e82810d57c24d7ae0af18bc34ac1ce"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave68/rt-actions-vibescript-r2/attempt-b/fields/duct/export/duct-section-source.10d",
+      "sha256": "a42662cc68ea969a4ce2b39ca511eb4dbdffd652de4a51d8b7731a9af1ea8c8d"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave68/rt-actions-vibescript-r2/attempt-b/fields/duct/export/duct.sdfb",
+      "sha256": "5191a7133311eb3b8acb9b53b1ce21fa9310efa9b5ee80b6559af72fca7cac83"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave68/rt-actions-vibescript-r2/attempt-b/fields/duct/produce.log",
+      "sha256": "faa46c1ac8f944451c86fd458993f1200da662f0dfb9f66fa14bf19fd6e3f6e0"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave68/rt-actions-vibescript-r2/attempt-b/fields/duct/source.vibe",
+      "sha256": "9c5bfeff3719c21310141b1016efdda9aa9a9c0ed6e9d08a67cb2793bf5614da"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave68/rt-actions-vibescript-r2/attempt-b/fields/whole/export/typed-vibescript-selective-surface-highlight-cutaway-and-literature-query-action-envelope-skl2.10d",
+      "sha256": "1cc759b718153f24de454480280b6847595d622b7986a0ac5703e731308252a4"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave68/rt-actions-vibescript-r2/attempt-b/fields/whole/export/typed-vibescript-selective-surface-highlight-cutaway-and-literature-query-action-envelope-skl2.sdfb",
+      "sha256": "b1b5a42ec79a297f245b4761eb7be9bff2dbfb7f78fb92702471f79930408813"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave68/rt-actions-vibescript-r2/attempt-b/fields/whole/export/whole.sdfb",
+      "sha256": "b1b5a42ec79a297f245b4761eb7be9bff2dbfb7f78fb92702471f79930408813"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave68/rt-actions-vibescript-r2/attempt-b/fields/whole/produce.log",
+      "sha256": "8a6040165c386f15190babf908cc88e5e7471e2c433a70cd435179452e64c894"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave68/rt-actions-vibescript-r2/attempt-b/fields/whole/source.vibe",
+      "sha256": "a5ab2230c138556eca410263a69da865c8e95d3463ad4a2af0b38dc371badcf2"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave68/rt-actions-vibescript-r2/attempt-b/geometry/export/bronchus.10d",
+      "sha256": "de2d888bd00de55c057c61a306d44afbf0c9e811bd34bc68a619be16bf28893f"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave68/rt-actions-vibescript-r2/attempt-b/geometry/export/duct-void.10d",
+      "sha256": "cfcf57d54760e6077fc16968b1096785b5150011ad8b0eede86fd81e6da5f7bb"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave68/rt-actions-vibescript-r2/attempt-b/geometry/export/duct.10d",
+      "sha256": "f9fd84b9338555be65c8f9bc7da62169c40120e497c324f26cabf6fb288517a3"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave68/rt-actions-vibescript-r2/attempt-b/geometry/export/whole.10d",
+      "sha256": "75ce471ba339a6367a6699a603d30b1dfc5b9b4b1a7afcfa39089429ea90d9a7"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave68/rt-actions-vibescript-r2/attempt-b/geometry/geometry-review.json",
+      "sha256": "3aaa6609335456301338834a4d703d8ca3a95ec1a0c80680a35267e535884a69"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave68/rt-actions-vibescript-r2/attempt-b/geometry/produce.log",
+      "sha256": "91c300eb8732181cfd0972f525c7dd34a147d55bb6fabab784f391435446fbf7"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave68/rt-actions-vibescript-r2/attempt-b/geometry/source.vibe",
+      "sha256": "b72e6719ebb15e077f98865b3f09b576ad4990337c1a86c1f50bd6909303956a"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave68/rt-actions-vibescript-r2/attempt-b/signed-registration.json",
+      "sha256": "937eb30ff8a56d85429386e60273af0d1e3aa78627f4c28ad249fe3589d81980"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave68/rt-actions-vibescript-r2/attempt-b/typed-descriptors-b/export/sections/axial-compound-region-pick.json",
+      "sha256": "ce9047690acba5b00fa9b2af13ec9f84dff6c9b946acc93e0554ceefad757a5f"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave68/rt-actions-vibescript-r2/attempt-b/typed-descriptors-b/export/sections/axial-duct-companion.json",
+      "sha256": "09748b9ee4be1b1f0d38387a9fd7ced9f73608b483fdc7f741c01fee88651ce4"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave68/rt-actions-vibescript-r2/attempt-b/typed-descriptors-b/export/sections/coronal-selective-bronchial-accent-oblique.json",
+      "sha256": "587c578f1de0118c2965326cc930506a156f8ae030b537d0b1ca09a71405bcae"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave68/rt-actions-vibescript-r2/attempt-b/typed-descriptors-b/export/sections/sagittal-action-target.json",
+      "sha256": "9b2e8c56b723f3682277bd13de4df2c8ca97fee121d82d3d497628ab245e00c2"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave68/rt-actions-vibescript-r2/attempt-b/typed-descriptors-b/produce.log",
+      "sha256": "861a3a3efd518726b3aa247b848217748ee797da1c27ee05f5b247dbb6acedab"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave68/rt-actions-vibescript-r2/attempt-b/typed-descriptors-b/source.vibe",
+      "sha256": "a66deae82ecb34fa4da296817261d8f1da66bf395e4ab920202798c2303f0081"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave68/rt-actions-vibescript-r2/author.py",
+      "sha256": "a442d3c0ebbabb03b9658a2ee88533db8e450a84696136b01e4a46356243743e"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave68/rt-actions-vibescript-r2/canonical/action-execution-receipt.json",
+      "sha256": "5ff2ec6741f387981b7f1865bb9acf3126a9e053ad84576244fd14663d0cad9e"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave68/rt-actions-vibescript-r2/canonical/actions.vibe",
+      "sha256": "afa4ffa24f0b6efc6a5ad8547342cfbf5b287dbd92efb21879d85f687763f972"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave68/rt-actions-vibescript-r2/canonical/authorship.n3",
+      "sha256": "3428cc19e216770a6b21437ceb785c8a9759d0bf55be4654200360e485d7ab9f"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave68/rt-actions-vibescript-r2/canonical/bundle-member-verification.json",
+      "sha256": "f1c4d2bd55253de52a71b105b234c9f4cf4503af8e5cadcbc3b76790adecc7d8"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave68/rt-actions-vibescript-r2/canonical/compile-element.log",
+      "sha256": "43888e4ec04aff903bcd6bb3f70f84f838dfa22bdbf6b249403164b5a04ff40f"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave68/rt-actions-vibescript-r2/canonical/compile-literature.log",
+      "sha256": "920f9b7e9ea2ac2899d1eb89b2f6f4c669ec8c0439b5a999058f9086edbd6eb1"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave68/rt-actions-vibescript-r2/canonical/compile-typed-vibescript-selective-surface-highlight-cutaway-and-literature-query-action-envelope-skl2.log",
+      "sha256": "e80fec1d400a39cbb66ba05a1801e0942d7499f11e06305c198389982bc53d3e"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave68/rt-actions-vibescript-r2/canonical/element.n3",
+      "sha256": "ac4b2b4a179fc62ae4bf770e494612a241727a1ffad1dee69126a8b427c72fef"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave68/rt-actions-vibescript-r2/canonical/element.q42",
+      "sha256": "242935110b250e3183c1389f2ff2a3fd986cf864939f2df0ab6eeafc1c08710b"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave68/rt-actions-vibescript-r2/canonical/element.shacl.ttl",
+      "sha256": "830813facd85d77f72ca473f052c888a897cbd7a5eaac7e44fb932c37c7f99b2"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave68/rt-actions-vibescript-r2/canonical/element.shex",
+      "sha256": "b3d9d86a2b9e5afcd3d16c3e0cd96a0d4ae24f161259fdb8b5fb6d2c63b6d4e6"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave68/rt-actions-vibescript-r2/canonical/export/action-execution-receipt.json",
+      "sha256": "5ff2ec6741f387981b7f1865bb9acf3126a9e053ad84576244fd14663d0cad9e"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave68/rt-actions-vibescript-r2/canonical/export/actions.vibe",
+      "sha256": "afa4ffa24f0b6efc6a5ad8547342cfbf5b287dbd92efb21879d85f687763f972"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave68/rt-actions-vibescript-r2/canonical/export/authoring/bronchus-local.vibe",
+      "sha256": "adf2165bc7130fdee76bdbe35a7159aef6e82810d57c24d7ae0af18bc34ac1ce"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave68/rt-actions-vibescript-r2/canonical/export/authoring/duct-local.vibe",
+      "sha256": "9c5bfeff3719c21310141b1016efdda9aa9a9c0ed6e9d08a67cb2793bf5614da"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave68/rt-actions-vibescript-r2/canonical/export/authoring/full-native-pair.vibe",
+      "sha256": "a5ab2230c138556eca410263a69da865c8e95d3463ad4a2af0b38dc371badcf2"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave68/rt-actions-vibescript-r2/canonical/export/authorship.n3",
+      "sha256": "3428cc19e216770a6b21437ceb785c8a9759d0bf55be4654200360e485d7ab9f"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave68/rt-actions-vibescript-r2/canonical/export/bronchus-section-source.10d",
+      "sha256": "d39d714af9befefef49c5d7120fe33d4da32ed0f8507c9fd229e4f9a24479635"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave68/rt-actions-vibescript-r2/canonical/export/bronchus.sdfb",
+      "sha256": "e03dbf45fcaa48304ed2268f13817866f860b7e78a5e4a952bfdfa600dacf1c1"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave68/rt-actions-vibescript-r2/canonical/export/controls/exact-coronal-open-sleeve.json",
+      "sha256": "841b8222dc4b28c1ad319b17c06ce9edf005832065a05f228e3df3509a26af59"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave68/rt-actions-vibescript-r2/canonical/export/dissection/axial-compound-control.10d",
+      "sha256": "9cf2a34c0f719707c2e19ca9f6d738f216293d6ec1f8bb60299cc87278f30638"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave68/rt-actions-vibescript-r2/canonical/export/duct-section-source.10d",
+      "sha256": "a42662cc68ea969a4ce2b39ca511eb4dbdffd652de4a51d8b7731a9af1ea8c8d"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave68/rt-actions-vibescript-r2/canonical/export/duct.sdfb",
+      "sha256": "5191a7133311eb3b8acb9b53b1ce21fa9310efa9b5ee80b6559af72fca7cac83"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave68/rt-actions-vibescript-r2/canonical/export/element.n3",
+      "sha256": "ac4b2b4a179fc62ae4bf770e494612a241727a1ffad1dee69126a8b427c72fef"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave68/rt-actions-vibescript-r2/canonical/export/element.q42",
+      "sha256": "242935110b250e3183c1389f2ff2a3fd986cf864939f2df0ab6eeafc1c08710b"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave68/rt-actions-vibescript-r2/canonical/export/element.shacl.ttl",
+      "sha256": "830813facd85d77f72ca473f052c888a897cbd7a5eaac7e44fb932c37c7f99b2"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave68/rt-actions-vibescript-r2/canonical/export/element.shex",
+      "sha256": "b3d9d86a2b9e5afcd3d16c3e0cd96a0d4ae24f161259fdb8b5fb6d2c63b6d4e6"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave68/rt-actions-vibescript-r2/canonical/export/identity.json",
+      "sha256": "d485bd0492a28fa0f6e74ee625c8fc6fef1e9dc15a20627031bbbcd505212b86"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave68/rt-actions-vibescript-r2/canonical/export/literature.n3",
+      "sha256": "b2ea34b9f6c4631fe8a9286f0a3c9c5f59d68051e6878efe811d5cef4cfd96bb"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave68/rt-actions-vibescript-r2/canonical/export/literature.q42",
+      "sha256": "b567f17765598a08cf7f10d9efc36fec231fdc55276d61abb6aac1b06bbc15d2"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave68/rt-actions-vibescript-r2/canonical/export/manifest.q42.yaml",
+      "sha256": "276940686d2415f34557ece3ade34796edb0f5ffb4870d54b25fb0eb172ad695"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave68/rt-actions-vibescript-r2/canonical/export/native-cut-gate.json",
+      "sha256": "ae5a7369334bc8902438d2d54e583728ba87b31aea29f5dd8feafec5f16883db"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave68/rt-actions-vibescript-r2/canonical/export/partonomy-rules.n3",
+      "sha256": "7ecf5f5f52cb5458a74c47dcc6a8cd7244162b8d9cbe285fb35571d2ad1a21f9"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave68/rt-actions-vibescript-r2/canonical/export/rights/authorship.n3",
+      "sha256": "3428cc19e216770a6b21437ceb785c8a9759d0bf55be4654200360e485d7ab9f"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave68/rt-actions-vibescript-r2/canonical/export/runtime-binding.json",
+      "sha256": "9336e29ca0b27970b1eeefd15e4781ad2e280ab56da00ed4b41f676c272588ae"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave68/rt-actions-vibescript-r2/canonical/export/runtime-witness.mjs",
+      "sha256": "465c57f944d54fe8f3a0e9bdd4a013d4d9969fab845e48aa21041753098cbf92"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave68/rt-actions-vibescript-r2/canonical/export/sections/axial-compound-region-pick.json",
+      "sha256": "ce9047690acba5b00fa9b2af13ec9f84dff6c9b946acc93e0554ceefad757a5f"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave68/rt-actions-vibescript-r2/canonical/export/sections/axial-duct-companion.json",
+      "sha256": "09748b9ee4be1b1f0d38387a9fd7ced9f73608b483fdc7f741c01fee88651ce4"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave68/rt-actions-vibescript-r2/canonical/export/sections/coronal-selective-bronchial-accent-oblique.json",
+      "sha256": "587c578f1de0118c2965326cc930506a156f8ae030b537d0b1ca09a71405bcae"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave68/rt-actions-vibescript-r2/canonical/export/sections/sagittal-action-target.json",
+      "sha256": "9b2e8c56b723f3682277bd13de4df2c8ca97fee121d82d3d497628ab245e00c2"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave68/rt-actions-vibescript-r2/canonical/export/selective-compound-accent.svg",
+      "sha256": "9b7ed7fbf1f6b55a0eba03c050d14cbf3c5c48ea50fc990f277e3d90125ccdf8"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave68/rt-actions-vibescript-r2/canonical/export/species.md",
+      "sha256": "0b765ab7985288bb1ceb81120d6b1c052cba277e9d731ad4b2fdc4866edd8171"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave68/rt-actions-vibescript-r2/canonical/export/typed-vibescript-selective-surface-highlight-cutaway-and-literature-query-action-envelope-skl2.10d",
+      "sha256": "1cc759b718153f24de454480280b6847595d622b7986a0ac5703e731308252a4"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave68/rt-actions-vibescript-r2/canonical/export/typed-vibescript-selective-surface-highlight-cutaway-and-literature-query-action-envelope-skl2.n3",
+      "sha256": "ac4b2b4a179fc62ae4bf770e494612a241727a1ffad1dee69126a8b427c72fef"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave68/rt-actions-vibescript-r2/canonical/export/typed-vibescript-selective-surface-highlight-cutaway-and-literature-query-action-envelope-skl2.q42",
+      "sha256": "9e0eed0e8dcb852b2625a5eef826ba8c0bc725da582042f6eadad830a2701bbd"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave68/rt-actions-vibescript-r2/canonical/export/typed-vibescript-selective-surface-highlight-cutaway-and-literature-query-action-envelope-skl2.sdfb",
+      "sha256": "b1b5a42ec79a297f245b4761eb7be9bff2dbfb7f78fb92702471f79930408813"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave68/rt-actions-vibescript-r2/canonical/fma-14667-label.log",
+      "sha256": "6c201dd5e4ec6f6fbb34785e25fb257711fcdbb746aca611bd0db0e8823b6c3f"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave68/rt-actions-vibescript-r2/canonical/fma-15076-label.log",
+      "sha256": "d1178d624b491e2c9c9bae3f8d7249945e2a593a71a2117d692934999d4211fe"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave68/rt-actions-vibescript-r2/canonical/fma-7397-label.log",
+      "sha256": "d486e2f88ed5822ec8a5eeff8312f25e319c4841ea50aa71b3957a595164cc0b"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave68/rt-actions-vibescript-r2/canonical/identity.json",
+      "sha256": "d485bd0492a28fa0f6e74ee625c8fc6fef1e9dc15a20627031bbbcd505212b86"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave68/rt-actions-vibescript-r2/canonical/literature.n3",
+      "sha256": "b2ea34b9f6c4631fe8a9286f0a3c9c5f59d68051e6878efe811d5cef4cfd96bb"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave68/rt-actions-vibescript-r2/canonical/literature.q42",
+      "sha256": "b567f17765598a08cf7f10d9efc36fec231fdc55276d61abb6aac1b06bbc15d2"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave68/rt-actions-vibescript-r2/canonical/manifest.q42.yaml",
+      "sha256": "276940686d2415f34557ece3ade34796edb0f5ffb4870d54b25fb0eb172ad695"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave68/rt-actions-vibescript-r2/canonical/native-cut-gate.json",
+      "sha256": "ae5a7369334bc8902438d2d54e583728ba87b31aea29f5dd8feafec5f16883db"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave68/rt-actions-vibescript-r2/canonical/parameter-ledger.json",
+      "sha256": "4dded4acee9cdff6586e6163671c772e968d944ea0d1f606e469694ac6ee48e6"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave68/rt-actions-vibescript-r2/canonical/partonomy-rules.n3",
+      "sha256": "7ecf5f5f52cb5458a74c47dcc6a8cd7244162b8d9cbe285fb35571d2ad1a21f9"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave68/rt-actions-vibescript-r2/canonical/preview/front-view-assumed.png",
+      "sha256": "f3891ba8f36093e7a081124036b7bb2b48aa7d4a36a2ad27e9e46247ec73aa91"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave68/rt-actions-vibescript-r2/canonical/preview/index.html",
+      "sha256": "ba6a4be44cb2804d7501366197b41ee18149c4225b2be0e49b52cb2cbb600834"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave68/rt-actions-vibescript-r2/canonical/preview/review-receipt.json",
+      "sha256": "9c80aadfcf612548d71b6dbc25e3d30ffa804e206e71cb2cc96db9ff4d629f10"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave68/rt-actions-vibescript-r2/canonical/preview/side-view-assumed.png",
+      "sha256": "edc0198968626d7eaa404c90ecfd6c76cde001ac44210048ddc3fc3b675377b0"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave68/rt-actions-vibescript-r2/canonical/preview/three-quarter-view-assumed.png",
+      "sha256": "d11359ece5f5fc66b8ecfcec3cabbbbd6463994f7fa6592a77477602396bc302"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave68/rt-actions-vibescript-r2/canonical/preview.log",
+      "sha256": "b0233d95880a21d81f934fe34a3d2ededc9eefc962e06647b2ce01b3055f7264"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave68/rt-actions-vibescript-r2/canonical/primary-address-verification.json",
+      "sha256": "1b4b32dac47150e53a79efed442bf5f356cc22cf6ba332998501dec909ec0bf8"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave68/rt-actions-vibescript-r2/canonical/produce.log",
+      "sha256": "46a27e60a02cc29e58516afd161d237f01f3b0e42f072115f56171f7050e1e83"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave68/rt-actions-vibescript-r2/canonical/reopen.log",
+      "sha256": "f899343581649dbbeb168273b5e491906813e68068bf61d7126f15a8c83bde1b"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave68/rt-actions-vibescript-r2/canonical/rights/authorship.n3",
+      "sha256": "3428cc19e216770a6b21437ceb785c8a9759d0bf55be4654200360e485d7ab9f"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave68/rt-actions-vibescript-r2/canonical/runtime-binding.json",
+      "sha256": "9336e29ca0b27970b1eeefd15e4781ad2e280ab56da00ed4b41f676c272588ae"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave68/rt-actions-vibescript-r2/canonical/runtime-packaged-replay-parity.json",
+      "sha256": "c48cddf5366623ca3e931dd11fad1a1d5db22c6d8b1d6e9363f022d9c491b7f9"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave68/rt-actions-vibescript-r2/canonical/runtime-packaged-replay.json",
+      "sha256": "ffd03b1392b00258bb65427e89dbba4f77c460482e4946e842ebd0e5c9f986b7"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave68/rt-actions-vibescript-r2/canonical/selective-compound-accent.svg",
+      "sha256": "9b7ed7fbf1f6b55a0eba03c050d14cbf3c5c48ea50fc990f277e3d90125ccdf8"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave68/rt-actions-vibescript-r2/canonical/semantic-parity.json",
+      "sha256": "e8eff1a28e5d0d70d7b59d8d0b415868552e92150adf5eda68cb47f40ace6e9f"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave68/rt-actions-vibescript-r2/canonical/source.vibe",
+      "sha256": "6384e34fac7f477a631d0bdae6bcd4ff798a4c3b20ee107f7aa6007a4689a529"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave68/rt-actions-vibescript-r2/canonical/sparql-element-cavities.log",
+      "sha256": "8bd9c34101c2475d7c166fc514ddc6f2db7a4f874e648bd58c8018fdb30f6053"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave68/rt-actions-vibescript-r2/canonical/sparql-element-masks.log",
+      "sha256": "5218cdfbe65955f755a144b7a7431cd6742854a32eb76ed532553ff010cee253"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave68/rt-actions-vibescript-r2/canonical/sparql-element-revision.log",
+      "sha256": "91481948cf1b08bc3e481ebddd38a76084d5374090d0bd64cdd22a3c8d202d8b"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave68/rt-actions-vibescript-r2/canonical/sparql-element-sections.log",
+      "sha256": "63ff370c6f1ee42216c65ab84542416791fcea0fbf82a405b939518bd268ca5e"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave68/rt-actions-vibescript-r2/canonical/sparql-element-triples.log",
+      "sha256": "1e2e2bbae1501eb0950f71400599fe3e096ae9de4c16f6c187ce32175add2d3f"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave68/rt-actions-vibescript-r2/canonical/sparql-literature-unadmitted.log",
+      "sha256": "082b2b2e0f32ac9ab5ffa02ccad4a6560a2604c099249806e594068d5fe69d1f"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave68/rt-actions-vibescript-r2/canonical/sparql-typed-vibescript-selective-surface-highlight-cutaway-and-literature-query-action-envelope-skl2-cavities.log",
+      "sha256": "5e6b886ad942a43074c114e4577b124edf988bf634ada0ba7a756bc83150f0c4"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave68/rt-actions-vibescript-r2/canonical/sparql-typed-vibescript-selective-surface-highlight-cutaway-and-literature-query-action-envelope-skl2-masks.log",
+      "sha256": "2dc92fb9b38c42e01a6f0696de1997d951f2b5a42050ed5adb3f7df0fa27297c"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave68/rt-actions-vibescript-r2/canonical/sparql-typed-vibescript-selective-surface-highlight-cutaway-and-literature-query-action-envelope-skl2-revision.log",
+      "sha256": "c11897f831150beef81371f8fec02ed6dccd1d167cff6b8380fd7a968b25863d"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave68/rt-actions-vibescript-r2/canonical/sparql-typed-vibescript-selective-surface-highlight-cutaway-and-literature-query-action-envelope-skl2-sections.log",
+      "sha256": "51b1c6fee7730e900058e224655b40966c446a2c9a3baf5cc52359230c6fb980"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave68/rt-actions-vibescript-r2/canonical/sparql-typed-vibescript-selective-surface-highlight-cutaway-and-literature-query-action-envelope-skl2-triples.log",
+      "sha256": "d5850a95894ca0ab43e03d3bee940b6aaa16f0f4afe099fb9059321b0f921586"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave68/rt-actions-vibescript-r2/canonical/species.md",
+      "sha256": "0b765ab7985288bb1ceb81120d6b1c052cba277e9d731ad4b2fdc4866edd8171"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave68/rt-actions-vibescript-r2/canonical/strict/typed-vibescript-selective-surface-highlight-cutaway-and-literature-query-action-envelope-skl2.hmc",
+      "sha256": "9d9e57aa95b3043815df4f36f293ac48663196a81b67cf227c7d6058dc2d5576"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave68/rt-actions-vibescript-r2/canonical/typed-vibescript-selective-surface-highlight-cutaway-and-literature-query-action-envelope-skl2.hmc",
+      "sha256": "9d9e57aa95b3043815df4f36f293ac48663196a81b67cf227c7d6058dc2d5576"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave68/rt-actions-vibescript-r2/canonical/typed-vibescript-selective-surface-highlight-cutaway-and-literature-query-action-envelope-skl2.n3",
+      "sha256": "ac4b2b4a179fc62ae4bf770e494612a241727a1ffad1dee69126a8b427c72fef"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave68/rt-actions-vibescript-r2/canonical/typed-vibescript-selective-surface-highlight-cutaway-and-literature-query-action-envelope-skl2.q42",
+      "sha256": "9e0eed0e8dcb852b2625a5eef826ba8c0bc725da582042f6eadad830a2701bbd"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave68/rt-actions-vibescript-r2/canonical/uberon-0001174-label.log",
+      "sha256": "c38e15d455509ab6da08b324ed4e1da53526fb061b5b17eb829f90e6cfb1964d"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave68/rt-actions-vibescript-r2/canonical/uberon-0004913-label.log",
+      "sha256": "29235832ca5e10c8ef2c7db278ab67f7018127c1f35d179041bf26ea697e10d2"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave68/rt-actions-vibescript-r2/canonical/uberon-0005244-label.log",
+      "sha256": "1739535369aa58e5981b1f93da7120fc29fa994c5ff58bc431363d4147f0109e"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave68/rt-actions-vibescript-r2/canonical/validate.log",
+      "sha256": "c008d0ebe5c20e1f726126244ca4f3bcd2733600feb8bc6ee0b9af310dc7ff63"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave68/rt-actions-vibescript-r2/canonical/verify.log",
+      "sha256": "2734da7831a78d65aa3b71807728cde22b46d64bdb612cf63cd5be7c93bd0e6b"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave68/rt-actions-vibescript-r2/runtime-witness.mjs",
+      "sha256": "465c57f944d54fe8f3a0e9bdd4a013d4d9969fab845e48aa21041753098cbf92"
+    }
+  ]
+}

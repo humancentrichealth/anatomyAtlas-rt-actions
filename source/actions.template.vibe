@@ -1,0 +1,53 @@
+// Copyright (c) 2026 Timothy Charles Holborn
+// CC BY-NC-ND 4.0 https://creativecommons.org/licenses/by-nc-nd/4.0/
+module anatomy_actions;
+
+pure fn command(kind: String, code: String, focus: String, view: String, evidence: String) -> Record {
+    return {kind: kind, code: code, focus: focus, view: view, evidence: evidence};
+}
+
+pure fn refuse(code: String) -> Record {
+    return command("reject", code, "", "", "");
+}
+
+pure fn decide(intent: String, revision: String, stage: String, side: String, scope: String, consent: String, view: String, focus: String, active: String) -> Record {
+    if revision != "__MEMBER_REVISION__" { return refuse("revision"); }
+    if stage != "adult-reference" { return refuse("stage"); }
+    if consent != "verified-public-teaching-fixture" { return refuse("consent"); }
+    if scope != "bronchus" && scope != "duct" && scope != "compound" { return refuse("scope"); }
+    if scope == "bronchus" && side != "right" { return refuse("side"); }
+    if scope == "duct" && side != "medial" { return refuse("side"); }
+    if scope == "compound" && side != "right+medial" { return refuse("side"); }
+    if scope == "bronchus" && view != "coronal-selective-bronchial-accent" { return refuse("view"); }
+    if scope == "duct" && view != "sagittal-action-target" { return refuse("view"); }
+    if scope == "compound" && view != "axial-compound-region-pick" { return refuse("view"); }
+    if intent == "cutaway" && focus == "" {
+        return command("mount-cutaway", "allowed", "", view, "");
+    }
+    if active != view { return refuse("inactive-view"); }
+    if intent == "reset" && focus == "" {
+        return command("clear-accent", "allowed", "", view, "");
+    }
+    if intent == "highlight" {
+        if scope == "bronchus" && (focus == "bronchial-wall" || focus == "bronchial-lumen") {
+            return command("accent-mask", "allowed", focus, view, "");
+        }
+        if scope == "duct" && (focus == "ductal-wall" || focus == "ductal-lumen") {
+            return command("accent-mask", "allowed", focus, view, "");
+        }
+        if scope == "compound" && (focus == "bronchial-wall+ductal-lumen" || focus == "both-lumens") {
+            return command("accent-mask", "allowed", focus, view, "");
+        }
+        return refuse("focus");
+    }
+    if intent == "literature" {
+        if (scope == "bronchus" || scope == "compound") && focus == "bronchial-lumen" {
+            return command("lookup-evidence", "allowed", focus, view, "bronchus");
+        }
+        if (scope == "duct" || scope == "compound") && focus == "ductal-lumen" {
+            return command("lookup-evidence", "allowed", focus, view, "duct");
+        }
+        return refuse("focus");
+    }
+    return refuse("intent");
+}

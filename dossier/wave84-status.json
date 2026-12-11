@@ -1,0 +1,9 @@
+{
+  "job": "RT-ACTIONS",
+  "assetId": "urn:qualia:anatomy:medical-atlas:runtime:adult-reference:typed-vibescript-selective-surface-highlight-cutaway-and-literature-query-action-envelope-skl2:r2",
+  "status": "reviewed-engineering-representative",
+  "clinicalRelease": "held-pending-qualified-review",
+  "scope": "The engineering package demonstrates typed VibeScript selective emphasis, cutaway picking and a bounded biomedical literature query through registered anatomical examples.",
+  "openScope": "Production visitor interaction, live service coverage and diagnostic applicability remain open.",
+  "sourceWaveDir": "C:\\github\\synth\\production\\anatomy-wave68\\rt-actions-vibescript-r2"
+}

@@ -1,0 +1,1045 @@
+{
+  "schema": "grok.anatomy-match/v1",
+  "write_root": "C:\\github\\synth\\production\\anatomy-wave68\\rt-actions-vibescript-r2",
+  "handoff_bytes": 49610,
+  "handoff_sha256": "74b89b6197d347b9bb2479cc4cd9585e7ffd6c475f5b85045917e581a082e127",
+  "checked_at": "2026-11-29T13:33:24.313192+00:00",
+  "claimed": [
+    {
+      "path": "C:\\github\\anatomy\\working\\medical-atlas\\production-wave-27\\evidence\\supporting\\anatomy-wave26\\resp-lungs\\right-superior-lobar-bronchus\\r2\\dist\\right-superior-lobar-bronchus.hmc",
+      "bytes": 1039957,
+      "sha256": "ea21ce5826ea93bc4d67653aa39eaf43db0b1c143795328c70623fba1aa0f3b4",
+      "claimed": "ea21ce5826ea93bc4d67653aa39eaf43db0b1c143795328c70623fba1aa0f3b4"
+    },
+    {
+      "path": "C:\\github\\ontology\\biomedical\\FMA\\fma.q42",
+      "bytes": 79689004,
+      "sha256": "8079aa91db8d48176ad6e5f08c445c236343020463ccc77d0160b6309d4967e6",
+      "claimed": "8079aa91db8d48176ad6e5f08c445c236343020463ccc77d0160b6309d4967e6"
+    },
+    {
+      "path": "C:\\github\\ontology\\biomedical\\uberon\\uberon.q42",
+      "bytes": 33421826,
+      "sha256": "bad192b68fc8db8ee60a1a11b287985118f1c21b5ca1a1e15f2b29a015679435",
+      "claimed": "bad192b68fc8db8ee60a1a11b287985118f1c21b5ca1a1e15f2b29a015679435"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave26\\resp-lungs\\right-superior-lobar-bronchus\\r2\\src\\superior-lobar.vibe",
+      "bytes": 13464,
+      "sha256": "56e13c46526b03a960f4169635c2fd1c970dbe70ca7fe6557c744352e286cd5d",
+      "claimed": "56e13c46526b03a960f4169635c2fd1c970dbe70ca7fe6557c744352e286cd5d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-biliary-pancreatic-r2\\author.py",
+      "bytes": 73599,
+      "sha256": "709aaebbd805f8f2785e35003f38d7aa7baeb3b5c57867d6de99597314ec1de4",
+      "claimed": "709aaebbd805f8f2785e35003f38d7aa7baeb3b5c57867d6de99597314ec1de4"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-biliary-pancreatic-r2\\canonical\\adult-hepatopancreatic-ampulla-of-vater-cystic-duct-and-pancreatic-divisum-variant-lumens.hmc",
+      "bytes": 8479256,
+      "sha256": "47c796f48b0d8d167ce721ffa835b90e19ba12973047efe72f1f3e364010b598",
+      "claimed": "47c796f48b0d8d167ce721ffa835b90e19ba12973047efe72f1f3e364010b598"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-actions-vibescript-r2\\actions.template.vibe",
+      "bytes": 2741,
+      "sha256": "29a3bbd5267fbc4db5ed64acb380ee891fbd7b333d4e8e693b82a80b9aede177",
+      "claimed": "29a3bbd5267fbc4db5ed64acb380ee891fbd7b333d4e8e693b82a80b9aede177"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-actions-vibescript-r2\\attempt-a\\typed-descriptors\\export\\sections\\coronal-selective-bronchial-accent.json",
+      "bytes": 954,
+      "sha256": "841b8222dc4b28c1ad319b17c06ce9edf005832065a05f228e3df3509a26af59",
+      "claimed": "841b8222dc4b28c1ad319b17c06ce9edf005832065a05f228e3df3509a26af59"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-actions-vibescript-r2\\attempt-b\\dissection\\export\\axial-compound-control.10d",
+      "bytes": 78336,
+      "sha256": "9cf2a34c0f719707c2e19ca9f6d738f216293d6ec1f8bb60299cc87278f30638",
+      "claimed": "9cf2a34c0f719707c2e19ca9f6d738f216293d6ec1f8bb60299cc87278f30638"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-actions-vibescript-r2\\attempt-b\\dissection\\preview\\front-view-assumed.png",
+      "bytes": 132086,
+      "sha256": "cb01ce46d1e98d26e04071f62850ea7cc19110fda0ebb70cf3d5fde1e679085b",
+      "claimed": "cb01ce46d1e98d26e04071f62850ea7cc19110fda0ebb70cf3d5fde1e679085b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-actions-vibescript-r2\\attempt-b\\dissection\\preview\\index.html",
+      "bytes": 584713,
+      "sha256": "ffc96656b757d46bb8c1ad73009d416a5a3faa553fb7d8d013097488a42a736c",
+      "claimed": "ffc96656b757d46bb8c1ad73009d416a5a3faa553fb7d8d013097488a42a736c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-actions-vibescript-r2\\attempt-b\\dissection\\preview\\review-receipt.json",
+      "bytes": 3777,
+      "sha256": "2d9e1457f64df660e9030d274391235f49072c84d2b15bf3ea54f04ae3e7a9bc",
+      "claimed": "2d9e1457f64df660e9030d274391235f49072c84d2b15bf3ea54f04ae3e7a9bc"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-actions-vibescript-r2\\attempt-b\\dissection\\preview\\side-view-assumed.png",
+      "bytes": 127414,
+      "sha256": "938f6b3bea12e6ac32e2c6b982ebd4f966895bc7ffd4d94dd5f9fc9febb5753c",
+      "claimed": "938f6b3bea12e6ac32e2c6b982ebd4f966895bc7ffd4d94dd5f9fc9febb5753c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-actions-vibescript-r2\\attempt-b\\dissection\\preview\\three-quarter-view-assumed.png",
+      "bytes": 162067,
+      "sha256": "f0dbdbd4644310b05f32f7a94acbb546901d16c0ecbd27662645d8e4d5e76315",
+      "claimed": "f0dbdbd4644310b05f32f7a94acbb546901d16c0ecbd27662645d8e4d5e76315"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-actions-vibescript-r2\\attempt-b\\dissection\\preview.log",
+      "bytes": 134,
+      "sha256": "88aeb5ea964e00974ddba1fa023153793c746bd854f410ce945e31d747962665",
+      "claimed": "88aeb5ea964e00974ddba1fa023153793c746bd854f410ce945e31d747962665"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-actions-vibescript-r2\\attempt-b\\dissection\\produce.log",
+      "bytes": 347,
+      "sha256": "839239413829b017fea06fb718c3c9376df7af648c052cdb472b5a80843ba8c5",
+      "claimed": "839239413829b017fea06fb718c3c9376df7af648c052cdb472b5a80843ba8c5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-actions-vibescript-r2\\attempt-b\\dissection\\source.vibe",
+      "bytes": 43864,
+      "sha256": "b025c2de42aa395c023dd0bdcd047c4ab41a9f76213aabcfe3d5480acf7a8516",
+      "claimed": "b025c2de42aa395c023dd0bdcd047c4ab41a9f76213aabcfe3d5480acf7a8516"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-actions-vibescript-r2\\attempt-b\\fields\\bronchus\\export\\bronchus-section-source.10d",
+      "bytes": 199936,
+      "sha256": "d39d714af9befefef49c5d7120fe33d4da32ed0f8507c9fd229e4f9a24479635",
+      "claimed": "d39d714af9befefef49c5d7120fe33d4da32ed0f8507c9fd229e4f9a24479635"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-actions-vibescript-r2\\attempt-b\\fields\\bronchus\\export\\bronchus.sdfb",
+      "bytes": 148672,
+      "sha256": "e03dbf45fcaa48304ed2268f13817866f860b7e78a5e4a952bfdfa600dacf1c1",
+      "claimed": "e03dbf45fcaa48304ed2268f13817866f860b7e78a5e4a952bfdfa600dacf1c1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-actions-vibescript-r2\\attempt-b\\fields\\bronchus\\produce.log",
+      "bytes": 352,
+      "sha256": "18e608a9f756c41eda9f832a75c7a68b11cac834409d1660d6811d66aab53945",
+      "claimed": "18e608a9f756c41eda9f832a75c7a68b11cac834409d1660d6811d66aab53945"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-actions-vibescript-r2\\attempt-b\\fields\\bronchus\\source.vibe",
+      "bytes": 12600,
+      "sha256": "adf2165bc7130fdee76bdbe35a7159aef6e82810d57c24d7ae0af18bc34ac1ce",
+      "claimed": "adf2165bc7130fdee76bdbe35a7159aef6e82810d57c24d7ae0af18bc34ac1ce"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-actions-vibescript-r2\\attempt-b\\fields\\duct\\export\\duct-section-source.10d",
+      "bytes": 264064,
+      "sha256": "a42662cc68ea969a4ce2b39ca511eb4dbdffd652de4a51d8b7731a9af1ea8c8d",
+      "claimed": "a42662cc68ea969a4ce2b39ca511eb4dbdffd652de4a51d8b7731a9af1ea8c8d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-actions-vibescript-r2\\attempt-b\\fields\\duct\\export\\duct.sdfb",
+      "bytes": 182080,
+      "sha256": "5191a7133311eb3b8acb9b53b1ce21fa9310efa9b5ee80b6559af72fca7cac83",
+      "claimed": "5191a7133311eb3b8acb9b53b1ce21fa9310efa9b5ee80b6559af72fca7cac83"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-actions-vibescript-r2\\attempt-b\\fields\\duct\\produce.log",
+      "bytes": 344,
+      "sha256": "faa46c1ac8f944451c86fd458993f1200da662f0dfb9f66fa14bf19fd6e3f6e0",
+      "claimed": "faa46c1ac8f944451c86fd458993f1200da662f0dfb9f66fa14bf19fd6e3f6e0"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-actions-vibescript-r2\\attempt-b\\fields\\duct\\source.vibe",
+      "bytes": 32361,
+      "sha256": "9c5bfeff3719c21310141b1016efdda9aa9a9c0ed6e9d08a67cb2793bf5614da",
+      "claimed": "9c5bfeff3719c21310141b1016efdda9aa9a9c0ed6e9d08a67cb2793bf5614da"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-actions-vibescript-r2\\attempt-b\\fields\\whole\\export\\typed-vibescript-selective-surface-highlight-cutaway-and-literature-query-action-envelope-skl2.10d",
+      "bytes": 301760,
+      "sha256": "1cc759b718153f24de454480280b6847595d622b7986a0ac5703e731308252a4",
+      "claimed": "1cc759b718153f24de454480280b6847595d622b7986a0ac5703e731308252a4"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-actions-vibescript-r2\\attempt-b\\fields\\whole\\export\\typed-vibescript-selective-surface-highlight-cutaway-and-literature-query-action-envelope-skl2.sdfb",
+      "bytes": 171712,
+      "sha256": "b1b5a42ec79a297f245b4761eb7be9bff2dbfb7f78fb92702471f79930408813",
+      "claimed": "b1b5a42ec79a297f245b4761eb7be9bff2dbfb7f78fb92702471f79930408813"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-actions-vibescript-r2\\attempt-b\\fields\\whole\\export\\whole.sdfb",
+      "bytes": 171712,
+      "sha256": "b1b5a42ec79a297f245b4761eb7be9bff2dbfb7f78fb92702471f79930408813",
+      "claimed": "b1b5a42ec79a297f245b4761eb7be9bff2dbfb7f78fb92702471f79930408813"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-actions-vibescript-r2\\attempt-b\\fields\\whole\\produce.log",
+      "bytes": 346,
+      "sha256": "8a6040165c386f15190babf908cc88e5e7471e2c433a70cd435179452e64c894",
+      "claimed": "8a6040165c386f15190babf908cc88e5e7471e2c433a70cd435179452e64c894"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-actions-vibescript-r2\\attempt-b\\fields\\whole\\source.vibe",
+      "bytes": 46223,
+      "sha256": "a5ab2230c138556eca410263a69da865c8e95d3463ad4a2af0b38dc371badcf2",
+      "claimed": "a5ab2230c138556eca410263a69da865c8e95d3463ad4a2af0b38dc371badcf2"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-actions-vibescript-r2\\attempt-b\\geometry\\export\\bronchus.10d",
+      "bytes": 50240,
+      "sha256": "de2d888bd00de55c057c61a306d44afbf0c9e811bd34bc68a619be16bf28893f",
+      "claimed": "de2d888bd00de55c057c61a306d44afbf0c9e811bd34bc68a619be16bf28893f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-actions-vibescript-r2\\attempt-b\\geometry\\export\\duct-void.10d",
+      "bytes": 35392,
+      "sha256": "cfcf57d54760e6077fc16968b1096785b5150011ad8b0eede86fd81e6da5f7bb",
+      "claimed": "cfcf57d54760e6077fc16968b1096785b5150011ad8b0eede86fd81e6da5f7bb"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-actions-vibescript-r2\\attempt-b\\geometry\\export\\duct.10d",
+      "bytes": 80896,
+      "sha256": "f9fd84b9338555be65c8f9bc7da62169c40120e497c324f26cabf6fb288517a3",
+      "claimed": "f9fd84b9338555be65c8f9bc7da62169c40120e497c324f26cabf6fb288517a3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-actions-vibescript-r2\\attempt-b\\geometry\\export\\whole.10d",
+      "bytes": 125696,
+      "sha256": "75ce471ba339a6367a6699a603d30b1dfc5b9b4b1a7afcfa39089429ea90d9a7",
+      "claimed": "75ce471ba339a6367a6699a603d30b1dfc5b9b4b1a7afcfa39089429ea90d9a7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-actions-vibescript-r2\\attempt-b\\geometry\\geometry-review.json",
+      "bytes": 10735,
+      "sha256": "3aaa6609335456301338834a4d703d8ca3a95ec1a0c80680a35267e535884a69",
+      "claimed": "3aaa6609335456301338834a4d703d8ca3a95ec1a0c80680a35267e535884a69"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-actions-vibescript-r2\\attempt-b\\geometry\\produce.log",
+      "bytes": 341,
+      "sha256": "91c300eb8732181cfd0972f525c7dd34a147d55bb6fabab784f391435446fbf7",
+      "claimed": "91c300eb8732181cfd0972f525c7dd34a147d55bb6fabab784f391435446fbf7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-actions-vibescript-r2\\attempt-b\\geometry\\source.vibe",
+      "bytes": 44595,
+      "sha256": "b72e6719ebb15e077f98865b3f09b576ad4990337c1a86c1f50bd6909303956a",
+      "claimed": "b72e6719ebb15e077f98865b3f09b576ad4990337c1a86c1f50bd6909303956a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-actions-vibescript-r2\\attempt-b\\signed-registration.json",
+      "bytes": 9133,
+      "sha256": "937eb30ff8a56d85429386e60273af0d1e3aa78627f4c28ad249fe3589d81980",
+      "claimed": "937eb30ff8a56d85429386e60273af0d1e3aa78627f4c28ad249fe3589d81980"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-actions-vibescript-r2\\attempt-b\\typed-descriptors-b\\export\\sections\\axial-compound-region-pick.json",
+      "bytes": 1271,
+      "sha256": "ce9047690acba5b00fa9b2af13ec9f84dff6c9b946acc93e0554ceefad757a5f",
+      "claimed": "ce9047690acba5b00fa9b2af13ec9f84dff6c9b946acc93e0554ceefad757a5f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-actions-vibescript-r2\\attempt-b\\typed-descriptors-b\\export\\sections\\axial-duct-companion.json",
+      "bytes": 1263,
+      "sha256": "09748b9ee4be1b1f0d38387a9fd7ced9f73608b483fdc7f741c01fee88651ce4",
+      "claimed": "09748b9ee4be1b1f0d38387a9fd7ced9f73608b483fdc7f741c01fee88651ce4"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-actions-vibescript-r2\\attempt-b\\typed-descriptors-b\\export\\sections\\coronal-selective-bronchial-accent-oblique.json",
+      "bytes": 1296,
+      "sha256": "587c578f1de0118c2965326cc930506a156f8ae030b537d0b1ca09a71405bcae",
+      "claimed": "587c578f1de0118c2965326cc930506a156f8ae030b537d0b1ca09a71405bcae"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-actions-vibescript-r2\\attempt-b\\typed-descriptors-b\\export\\sections\\sagittal-action-target.json",
+      "bytes": 1265,
+      "sha256": "9b2e8c56b723f3682277bd13de4df2c8ca97fee121d82d3d497628ab245e00c2",
+      "claimed": "9b2e8c56b723f3682277bd13de4df2c8ca97fee121d82d3d497628ab245e00c2"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-actions-vibescript-r2\\attempt-b\\typed-descriptors-b\\produce.log",
+      "bytes": 366,
+      "sha256": "861a3a3efd518726b3aa247b848217748ee797da1c27ee05f5b247dbb6acedab",
+      "claimed": "861a3a3efd518726b3aa247b848217748ee797da1c27ee05f5b247dbb6acedab"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-actions-vibescript-r2\\attempt-b\\typed-descriptors-b\\source.vibe",
+      "bytes": 1127,
+      "sha256": "a66deae82ecb34fa4da296817261d8f1da66bf395e4ab920202798c2303f0081",
+      "claimed": "a66deae82ecb34fa4da296817261d8f1da66bf395e4ab920202798c2303f0081"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-actions-vibescript-r2\\author.py",
+      "bytes": 66068,
+      "sha256": "a442d3c0ebbabb03b9658a2ee88533db8e450a84696136b01e4a46356243743e",
+      "claimed": "a442d3c0ebbabb03b9658a2ee88533db8e450a84696136b01e4a46356243743e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-actions-vibescript-r2\\canonical\\action-execution-receipt.json",
+      "bytes": 116876,
+      "sha256": "5ff2ec6741f387981b7f1865bb9acf3126a9e053ad84576244fd14663d0cad9e",
+      "claimed": "5ff2ec6741f387981b7f1865bb9acf3126a9e053ad84576244fd14663d0cad9e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-actions-vibescript-r2\\canonical\\actions.vibe",
+      "bytes": 2785,
+      "sha256": "afa4ffa24f0b6efc6a5ad8547342cfbf5b287dbd92efb21879d85f687763f972",
+      "claimed": "afa4ffa24f0b6efc6a5ad8547342cfbf5b287dbd92efb21879d85f687763f972"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-actions-vibescript-r2\\canonical\\authorship.n3",
+      "bytes": 807,
+      "sha256": "3428cc19e216770a6b21437ceb785c8a9759d0bf55be4654200360e485d7ab9f",
+      "claimed": "3428cc19e216770a6b21437ceb785c8a9759d0bf55be4654200360e485d7ab9f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-actions-vibescript-r2\\canonical\\bundle-member-verification.json",
+      "bytes": 1817,
+      "sha256": "f1c4d2bd55253de52a71b105b234c9f4cf4503af8e5cadcbc3b76790adecc7d8",
+      "claimed": "f1c4d2bd55253de52a71b105b234c9f4cf4503af8e5cadcbc3b76790adecc7d8"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-actions-vibescript-r2\\canonical\\compile-element.log",
+      "bytes": 821,
+      "sha256": "43888e4ec04aff903bcd6bb3f70f84f838dfa22bdbf6b249403164b5a04ff40f",
+      "claimed": "43888e4ec04aff903bcd6bb3f70f84f838dfa22bdbf6b249403164b5a04ff40f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-actions-vibescript-r2\\canonical\\compile-literature.log",
+      "bytes": 833,
+      "sha256": "920f9b7e9ea2ac2899d1eb89b2f6f4c669ec8c0439b5a999058f9086edbd6eb1",
+      "claimed": "920f9b7e9ea2ac2899d1eb89b2f6f4c669ec8c0439b5a999058f9086edbd6eb1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-actions-vibescript-r2\\canonical\\compile-typed-vibescript-selective-surface-highlight-cutaway-and-literature-query-action-envelope-skl2.log",
+      "bytes": 1169,
+      "sha256": "e80fec1d400a39cbb66ba05a1801e0942d7499f11e06305c198389982bc53d3e",
+      "claimed": "e80fec1d400a39cbb66ba05a1801e0942d7499f11e06305c198389982bc53d3e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-actions-vibescript-r2\\canonical\\element.n3",
+      "bytes": 18539,
+      "sha256": "ac4b2b4a179fc62ae4bf770e494612a241727a1ffad1dee69126a8b427c72fef",
+      "claimed": "ac4b2b4a179fc62ae4bf770e494612a241727a1ffad1dee69126a8b427c72fef"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-actions-vibescript-r2\\canonical\\element.q42",
+      "bytes": 8948,
+      "sha256": "242935110b250e3183c1389f2ff2a3fd986cf864939f2df0ab6eeafc1c08710b",
+      "claimed": "242935110b250e3183c1389f2ff2a3fd986cf864939f2df0ab6eeafc1c08710b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-actions-vibescript-r2\\canonical\\element.shacl.ttl",
+      "bytes": 1357,
+      "sha256": "830813facd85d77f72ca473f052c888a897cbd7a5eaac7e44fb932c37c7f99b2",
+      "claimed": "830813facd85d77f72ca473f052c888a897cbd7a5eaac7e44fb932c37c7f99b2"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-actions-vibescript-r2\\canonical\\element.shex",
+      "bytes": 681,
+      "sha256": "b3d9d86a2b9e5afcd3d16c3e0cd96a0d4ae24f161259fdb8b5fb6d2c63b6d4e6",
+      "claimed": "b3d9d86a2b9e5afcd3d16c3e0cd96a0d4ae24f161259fdb8b5fb6d2c63b6d4e6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-actions-vibescript-r2\\canonical\\export\\action-execution-receipt.json",
+      "bytes": 116876,
+      "sha256": "5ff2ec6741f387981b7f1865bb9acf3126a9e053ad84576244fd14663d0cad9e",
+      "claimed": "5ff2ec6741f387981b7f1865bb9acf3126a9e053ad84576244fd14663d0cad9e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-actions-vibescript-r2\\canonical\\export\\actions.vibe",
+      "bytes": 2785,
+      "sha256": "afa4ffa24f0b6efc6a5ad8547342cfbf5b287dbd92efb21879d85f687763f972",
+      "claimed": "afa4ffa24f0b6efc6a5ad8547342cfbf5b287dbd92efb21879d85f687763f972"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-actions-vibescript-r2\\canonical\\export\\authoring\\bronchus-local.vibe",
+      "bytes": 12600,
+      "sha256": "adf2165bc7130fdee76bdbe35a7159aef6e82810d57c24d7ae0af18bc34ac1ce",
+      "claimed": "adf2165bc7130fdee76bdbe35a7159aef6e82810d57c24d7ae0af18bc34ac1ce"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-actions-vibescript-r2\\canonical\\export\\authoring\\duct-local.vibe",
+      "bytes": 32361,
+      "sha256": "9c5bfeff3719c21310141b1016efdda9aa9a9c0ed6e9d08a67cb2793bf5614da",
+      "claimed": "9c5bfeff3719c21310141b1016efdda9aa9a9c0ed6e9d08a67cb2793bf5614da"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-actions-vibescript-r2\\canonical\\export\\authoring\\full-native-pair.vibe",
+      "bytes": 46223,
+      "sha256": "a5ab2230c138556eca410263a69da865c8e95d3463ad4a2af0b38dc371badcf2",
+      "claimed": "a5ab2230c138556eca410263a69da865c8e95d3463ad4a2af0b38dc371badcf2"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-actions-vibescript-r2\\canonical\\export\\authorship.n3",
+      "bytes": 807,
+      "sha256": "3428cc19e216770a6b21437ceb785c8a9759d0bf55be4654200360e485d7ab9f",
+      "claimed": "3428cc19e216770a6b21437ceb785c8a9759d0bf55be4654200360e485d7ab9f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-actions-vibescript-r2\\canonical\\export\\bronchus-section-source.10d",
+      "bytes": 199936,
+      "sha256": "d39d714af9befefef49c5d7120fe33d4da32ed0f8507c9fd229e4f9a24479635",
+      "claimed": "d39d714af9befefef49c5d7120fe33d4da32ed0f8507c9fd229e4f9a24479635"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-actions-vibescript-r2\\canonical\\export\\bronchus.sdfb",
+      "bytes": 148672,
+      "sha256": "e03dbf45fcaa48304ed2268f13817866f860b7e78a5e4a952bfdfa600dacf1c1",
+      "claimed": "e03dbf45fcaa48304ed2268f13817866f860b7e78a5e4a952bfdfa600dacf1c1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-actions-vibescript-r2\\canonical\\export\\controls\\exact-coronal-open-sleeve.json",
+      "bytes": 954,
+      "sha256": "841b8222dc4b28c1ad319b17c06ce9edf005832065a05f228e3df3509a26af59",
+      "claimed": "841b8222dc4b28c1ad319b17c06ce9edf005832065a05f228e3df3509a26af59"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-actions-vibescript-r2\\canonical\\export\\dissection\\axial-compound-control.10d",
+      "bytes": 78336,
+      "sha256": "9cf2a34c0f719707c2e19ca9f6d738f216293d6ec1f8bb60299cc87278f30638",
+      "claimed": "9cf2a34c0f719707c2e19ca9f6d738f216293d6ec1f8bb60299cc87278f30638"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-actions-vibescript-r2\\canonical\\export\\duct-section-source.10d",
+      "bytes": 264064,
+      "sha256": "a42662cc68ea969a4ce2b39ca511eb4dbdffd652de4a51d8b7731a9af1ea8c8d",
+      "claimed": "a42662cc68ea969a4ce2b39ca511eb4dbdffd652de4a51d8b7731a9af1ea8c8d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-actions-vibescript-r2\\canonical\\export\\duct.sdfb",
+      "bytes": 182080,
+      "sha256": "5191a7133311eb3b8acb9b53b1ce21fa9310efa9b5ee80b6559af72fca7cac83",
+      "claimed": "5191a7133311eb3b8acb9b53b1ce21fa9310efa9b5ee80b6559af72fca7cac83"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-actions-vibescript-r2\\canonical\\export\\element.n3",
+      "bytes": 18539,
+      "sha256": "ac4b2b4a179fc62ae4bf770e494612a241727a1ffad1dee69126a8b427c72fef",
+      "claimed": "ac4b2b4a179fc62ae4bf770e494612a241727a1ffad1dee69126a8b427c72fef"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-actions-vibescript-r2\\canonical\\export\\element.q42",
+      "bytes": 8948,
+      "sha256": "242935110b250e3183c1389f2ff2a3fd986cf864939f2df0ab6eeafc1c08710b",
+      "claimed": "242935110b250e3183c1389f2ff2a3fd986cf864939f2df0ab6eeafc1c08710b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-actions-vibescript-r2\\canonical\\export\\element.shacl.ttl",
+      "bytes": 1357,
+      "sha256": "830813facd85d77f72ca473f052c888a897cbd7a5eaac7e44fb932c37c7f99b2",
+      "claimed": "830813facd85d77f72ca473f052c888a897cbd7a5eaac7e44fb932c37c7f99b2"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-actions-vibescript-r2\\canonical\\export\\element.shex",
+      "bytes": 681,
+      "sha256": "b3d9d86a2b9e5afcd3d16c3e0cd96a0d4ae24f161259fdb8b5fb6d2c63b6d4e6",
+      "claimed": "b3d9d86a2b9e5afcd3d16c3e0cd96a0d4ae24f161259fdb8b5fb6d2c63b6d4e6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-actions-vibescript-r2\\canonical\\export\\identity.json",
+      "bytes": 1555,
+      "sha256": "d485bd0492a28fa0f6e74ee625c8fc6fef1e9dc15a20627031bbbcd505212b86",
+      "claimed": "d485bd0492a28fa0f6e74ee625c8fc6fef1e9dc15a20627031bbbcd505212b86"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-actions-vibescript-r2\\canonical\\export\\literature.n3",
+      "bytes": 3525,
+      "sha256": "b2ea34b9f6c4631fe8a9286f0a3c9c5f59d68051e6878efe811d5cef4cfd96bb",
+      "claimed": "b2ea34b9f6c4631fe8a9286f0a3c9c5f59d68051e6878efe811d5cef4cfd96bb"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-actions-vibescript-r2\\canonical\\export\\literature.q42",
+      "bytes": 3129,
+      "sha256": "b567f17765598a08cf7f10d9efc36fec231fdc55276d61abb6aac1b06bbc15d2",
+      "claimed": "b567f17765598a08cf7f10d9efc36fec231fdc55276d61abb6aac1b06bbc15d2"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-actions-vibescript-r2\\canonical\\export\\manifest.q42.yaml",
+      "bytes": 3187,
+      "sha256": "276940686d2415f34557ece3ade34796edb0f5ffb4870d54b25fb0eb172ad695",
+      "claimed": "276940686d2415f34557ece3ade34796edb0f5ffb4870d54b25fb0eb172ad695"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-actions-vibescript-r2\\canonical\\export\\native-cut-gate.json",
+      "bytes": 13754,
+      "sha256": "ae5a7369334bc8902438d2d54e583728ba87b31aea29f5dd8feafec5f16883db",
+      "claimed": "ae5a7369334bc8902438d2d54e583728ba87b31aea29f5dd8feafec5f16883db"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-actions-vibescript-r2\\canonical\\export\\partonomy-rules.n3",
+      "bytes": 634,
+      "sha256": "7ecf5f5f52cb5458a74c47dcc6a8cd7244162b8d9cbe285fb35571d2ad1a21f9",
+      "claimed": "7ecf5f5f52cb5458a74c47dcc6a8cd7244162b8d9cbe285fb35571d2ad1a21f9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-actions-vibescript-r2\\canonical\\export\\rights\\authorship.n3",
+      "bytes": 807,
+      "sha256": "3428cc19e216770a6b21437ceb785c8a9759d0bf55be4654200360e485d7ab9f",
+      "claimed": "3428cc19e216770a6b21437ceb785c8a9759d0bf55be4654200360e485d7ab9f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-actions-vibescript-r2\\canonical\\export\\runtime-binding.json",
+      "bytes": 4038,
+      "sha256": "9336e29ca0b27970b1eeefd15e4781ad2e280ab56da00ed4b41f676c272588ae",
+      "claimed": "9336e29ca0b27970b1eeefd15e4781ad2e280ab56da00ed4b41f676c272588ae"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-actions-vibescript-r2\\canonical\\export\\runtime-witness.mjs",
+      "bytes": 14280,
+      "sha256": "465c57f944d54fe8f3a0e9bdd4a013d4d9969fab845e48aa21041753098cbf92",
+      "claimed": "465c57f944d54fe8f3a0e9bdd4a013d4d9969fab845e48aa21041753098cbf92"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-actions-vibescript-r2\\canonical\\export\\sections\\axial-compound-region-pick.json",
+      "bytes": 1271,
+      "sha256": "ce9047690acba5b00fa9b2af13ec9f84dff6c9b946acc93e0554ceefad757a5f",
+      "claimed": "ce9047690acba5b00fa9b2af13ec9f84dff6c9b946acc93e0554ceefad757a5f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-actions-vibescript-r2\\canonical\\export\\sections\\axial-duct-companion.json",
+      "bytes": 1263,
+      "sha256": "09748b9ee4be1b1f0d38387a9fd7ced9f73608b483fdc7f741c01fee88651ce4",
+      "claimed": "09748b9ee4be1b1f0d38387a9fd7ced9f73608b483fdc7f741c01fee88651ce4"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-actions-vibescript-r2\\canonical\\export\\sections\\coronal-selective-bronchial-accent-oblique.json",
+      "bytes": 1296,
+      "sha256": "587c578f1de0118c2965326cc930506a156f8ae030b537d0b1ca09a71405bcae",
+      "claimed": "587c578f1de0118c2965326cc930506a156f8ae030b537d0b1ca09a71405bcae"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-actions-vibescript-r2\\canonical\\export\\sections\\sagittal-action-target.json",
+      "bytes": 1265,
+      "sha256": "9b2e8c56b723f3682277bd13de4df2c8ca97fee121d82d3d497628ab245e00c2",
+      "claimed": "9b2e8c56b723f3682277bd13de4df2c8ca97fee121d82d3d497628ab245e00c2"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-actions-vibescript-r2\\canonical\\export\\selective-compound-accent.svg",
+      "bytes": 31664,
+      "sha256": "9b7ed7fbf1f6b55a0eba03c050d14cbf3c5c48ea50fc990f277e3d90125ccdf8",
+      "claimed": "9b7ed7fbf1f6b55a0eba03c050d14cbf3c5c48ea50fc990f277e3d90125ccdf8"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-actions-vibescript-r2\\canonical\\export\\species.md",
+      "bytes": 1808,
+      "sha256": "0b765ab7985288bb1ceb81120d6b1c052cba277e9d731ad4b2fdc4866edd8171",
+      "claimed": "0b765ab7985288bb1ceb81120d6b1c052cba277e9d731ad4b2fdc4866edd8171"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-actions-vibescript-r2\\canonical\\export\\typed-vibescript-selective-surface-highlight-cutaway-and-literature-query-action-envelope-skl2.10d",
+      "bytes": 301760,
+      "sha256": "1cc759b718153f24de454480280b6847595d622b7986a0ac5703e731308252a4",
+      "claimed": "1cc759b718153f24de454480280b6847595d622b7986a0ac5703e731308252a4"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-actions-vibescript-r2\\canonical\\export\\typed-vibescript-selective-surface-highlight-cutaway-and-literature-query-action-envelope-skl2.n3",
+      "bytes": 18539,
+      "sha256": "ac4b2b4a179fc62ae4bf770e494612a241727a1ffad1dee69126a8b427c72fef",
+      "claimed": "ac4b2b4a179fc62ae4bf770e494612a241727a1ffad1dee69126a8b427c72fef"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-actions-vibescript-r2\\canonical\\export\\typed-vibescript-selective-surface-highlight-cutaway-and-literature-query-action-envelope-skl2.q42",
+      "bytes": 8948,
+      "sha256": "9e0eed0e8dcb852b2625a5eef826ba8c0bc725da582042f6eadad830a2701bbd",
+      "claimed": "9e0eed0e8dcb852b2625a5eef826ba8c0bc725da582042f6eadad830a2701bbd"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-actions-vibescript-r2\\canonical\\export\\typed-vibescript-selective-surface-highlight-cutaway-and-literature-query-action-envelope-skl2.sdfb",
+      "bytes": 171712,
+      "sha256": "b1b5a42ec79a297f245b4761eb7be9bff2dbfb7f78fb92702471f79930408813",
+      "claimed": "b1b5a42ec79a297f245b4761eb7be9bff2dbfb7f78fb92702471f79930408813"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-actions-vibescript-r2\\canonical\\fma-14667-label.log",
+      "bytes": 238,
+      "sha256": "6c201dd5e4ec6f6fbb34785e25fb257711fcdbb746aca611bd0db0e8823b6c3f",
+      "claimed": "6c201dd5e4ec6f6fbb34785e25fb257711fcdbb746aca611bd0db0e8823b6c3f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-actions-vibescript-r2\\canonical\\fma-15076-label.log",
+      "bytes": 254,
+      "sha256": "d1178d624b491e2c9c9bae3f8d7249945e2a593a71a2117d692934999d4211fe",
+      "claimed": "d1178d624b491e2c9c9bae3f8d7249945e2a593a71a2117d692934999d4211fe"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-actions-vibescript-r2\\canonical\\fma-7397-label.log",
+      "bytes": 264,
+      "sha256": "d486e2f88ed5822ec8a5eeff8312f25e319c4841ea50aa71b3957a595164cc0b",
+      "claimed": "d486e2f88ed5822ec8a5eeff8312f25e319c4841ea50aa71b3957a595164cc0b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-actions-vibescript-r2\\canonical\\identity.json",
+      "bytes": 1555,
+      "sha256": "d485bd0492a28fa0f6e74ee625c8fc6fef1e9dc15a20627031bbbcd505212b86",
+      "claimed": "d485bd0492a28fa0f6e74ee625c8fc6fef1e9dc15a20627031bbbcd505212b86"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-actions-vibescript-r2\\canonical\\literature.n3",
+      "bytes": 3525,
+      "sha256": "b2ea34b9f6c4631fe8a9286f0a3c9c5f59d68051e6878efe811d5cef4cfd96bb",
+      "claimed": "b2ea34b9f6c4631fe8a9286f0a3c9c5f59d68051e6878efe811d5cef4cfd96bb"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-actions-vibescript-r2\\canonical\\literature.q42",
+      "bytes": 3129,
+      "sha256": "b567f17765598a08cf7f10d9efc36fec231fdc55276d61abb6aac1b06bbc15d2",
+      "claimed": "b567f17765598a08cf7f10d9efc36fec231fdc55276d61abb6aac1b06bbc15d2"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-actions-vibescript-r2\\canonical\\manifest.q42.yaml",
+      "bytes": 3187,
+      "sha256": "276940686d2415f34557ece3ade34796edb0f5ffb4870d54b25fb0eb172ad695",
+      "claimed": "276940686d2415f34557ece3ade34796edb0f5ffb4870d54b25fb0eb172ad695"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-actions-vibescript-r2\\canonical\\native-cut-gate.json",
+      "bytes": 13754,
+      "sha256": "ae5a7369334bc8902438d2d54e583728ba87b31aea29f5dd8feafec5f16883db",
+      "claimed": "ae5a7369334bc8902438d2d54e583728ba87b31aea29f5dd8feafec5f16883db"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-actions-vibescript-r2\\canonical\\parameter-ledger.json",
+      "bytes": 3838,
+      "sha256": "4dded4acee9cdff6586e6163671c772e968d944ea0d1f606e469694ac6ee48e6",
+      "claimed": "4dded4acee9cdff6586e6163671c772e968d944ea0d1f606e469694ac6ee48e6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-actions-vibescript-r2\\canonical\\partonomy-rules.n3",
+      "bytes": 634,
+      "sha256": "7ecf5f5f52cb5458a74c47dcc6a8cd7244162b8d9cbe285fb35571d2ad1a21f9",
+      "claimed": "7ecf5f5f52cb5458a74c47dcc6a8cd7244162b8d9cbe285fb35571d2ad1a21f9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-actions-vibescript-r2\\canonical\\preview\\front-view-assumed.png",
+      "bytes": 221638,
+      "sha256": "f3891ba8f36093e7a081124036b7bb2b48aa7d4a36a2ad27e9e46247ec73aa91",
+      "claimed": "f3891ba8f36093e7a081124036b7bb2b48aa7d4a36a2ad27e9e46247ec73aa91"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-actions-vibescript-r2\\canonical\\preview\\index.html",
+      "bytes": 781953,
+      "sha256": "ba6a4be44cb2804d7501366197b41ee18149c4225b2be0e49b52cb2cbb600834",
+      "claimed": "ba6a4be44cb2804d7501366197b41ee18149c4225b2be0e49b52cb2cbb600834"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-actions-vibescript-r2\\canonical\\preview\\review-receipt.json",
+      "bytes": 4001,
+      "sha256": "9c80aadfcf612548d71b6dbc25e3d30ffa804e206e71cb2cc96db9ff4d629f10",
+      "claimed": "9c80aadfcf612548d71b6dbc25e3d30ffa804e206e71cb2cc96db9ff4d629f10"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-actions-vibescript-r2\\canonical\\preview\\side-view-assumed.png",
+      "bytes": 135125,
+      "sha256": "edc0198968626d7eaa404c90ecfd6c76cde001ac44210048ddc3fc3b675377b0",
+      "claimed": "edc0198968626d7eaa404c90ecfd6c76cde001ac44210048ddc3fc3b675377b0"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-actions-vibescript-r2\\canonical\\preview\\three-quarter-view-assumed.png",
+      "bytes": 212398,
+      "sha256": "d11359ece5f5fc66b8ecfcec3cabbbbd6463994f7fa6592a77477602396bc302",
+      "claimed": "d11359ece5f5fc66b8ecfcec3cabbbbd6463994f7fa6592a77477602396bc302"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-actions-vibescript-r2\\canonical\\preview.log",
+      "bytes": 123,
+      "sha256": "b0233d95880a21d81f934fe34a3d2ededc9eefc962e06647b2ce01b3055f7264",
+      "claimed": "b0233d95880a21d81f934fe34a3d2ededc9eefc962e06647b2ce01b3055f7264"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-actions-vibescript-r2\\canonical\\primary-address-verification.json",
+      "bytes": 251,
+      "sha256": "1b4b32dac47150e53a79efed442bf5f356cc22cf6ba332998501dec909ec0bf8",
+      "claimed": "1b4b32dac47150e53a79efed442bf5f356cc22cf6ba332998501dec909ec0bf8"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-actions-vibescript-r2\\canonical\\produce.log",
+      "bytes": 410,
+      "sha256": "46a27e60a02cc29e58516afd161d237f01f3b0e42f072115f56171f7050e1e83",
+      "claimed": "46a27e60a02cc29e58516afd161d237f01f3b0e42f072115f56171f7050e1e83"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-actions-vibescript-r2\\canonical\\reopen.log",
+      "bytes": 424,
+      "sha256": "f899343581649dbbeb168273b5e491906813e68068bf61d7126f15a8c83bde1b",
+      "claimed": "f899343581649dbbeb168273b5e491906813e68068bf61d7126f15a8c83bde1b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-actions-vibescript-r2\\canonical\\rights\\authorship.n3",
+      "bytes": 807,
+      "sha256": "3428cc19e216770a6b21437ceb785c8a9759d0bf55be4654200360e485d7ab9f",
+      "claimed": "3428cc19e216770a6b21437ceb785c8a9759d0bf55be4654200360e485d7ab9f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-actions-vibescript-r2\\canonical\\runtime-binding.json",
+      "bytes": 4038,
+      "sha256": "9336e29ca0b27970b1eeefd15e4781ad2e280ab56da00ed4b41f676c272588ae",
+      "claimed": "9336e29ca0b27970b1eeefd15e4781ad2e280ab56da00ed4b41f676c272588ae"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-actions-vibescript-r2\\canonical\\runtime-packaged-replay-parity.json",
+      "bytes": 655,
+      "sha256": "c48cddf5366623ca3e931dd11fad1a1d5db22c6d8b1d6e9363f022d9c491b7f9",
+      "claimed": "c48cddf5366623ca3e931dd11fad1a1d5db22c6d8b1d6e9363f022d9c491b7f9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-actions-vibescript-r2\\canonical\\runtime-packaged-replay.json",
+      "bytes": 116876,
+      "sha256": "ffd03b1392b00258bb65427e89dbba4f77c460482e4946e842ebd0e5c9f986b7",
+      "claimed": "ffd03b1392b00258bb65427e89dbba4f77c460482e4946e842ebd0e5c9f986b7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-actions-vibescript-r2\\canonical\\selective-compound-accent.svg",
+      "bytes": 31664,
+      "sha256": "9b7ed7fbf1f6b55a0eba03c050d14cbf3c5c48ea50fc990f277e3d90125ccdf8",
+      "claimed": "9b7ed7fbf1f6b55a0eba03c050d14cbf3c5c48ea50fc990f277e3d90125ccdf8"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-actions-vibescript-r2\\canonical\\semantic-parity.json",
+      "bytes": 7848,
+      "sha256": "e8eff1a28e5d0d70d7b59d8d0b415868552e92150adf5eda68cb47f40ace6e9f",
+      "claimed": "e8eff1a28e5d0d70d7b59d8d0b415868552e92150adf5eda68cb47f40ace6e9f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-actions-vibescript-r2\\canonical\\source.vibe",
+      "bytes": 3466,
+      "sha256": "6384e34fac7f477a631d0bdae6bcd4ff798a4c3b20ee107f7aa6007a4689a529",
+      "claimed": "6384e34fac7f477a631d0bdae6bcd4ff798a4c3b20ee107f7aa6007a4689a529"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-actions-vibescript-r2\\canonical\\sparql-element-cavities.log",
+      "bytes": 1068,
+      "sha256": "8bd9c34101c2475d7c166fc514ddc6f2db7a4f874e648bd58c8018fdb30f6053",
+      "claimed": "8bd9c34101c2475d7c166fc514ddc6f2db7a4f874e648bd58c8018fdb30f6053"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-actions-vibescript-r2\\canonical\\sparql-element-masks.log",
+      "bytes": 375,
+      "sha256": "5218cdfbe65955f755a144b7a7431cd6742854a32eb76ed532553ff010cee253",
+      "claimed": "5218cdfbe65955f755a144b7a7431cd6742854a32eb76ed532553ff010cee253"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-actions-vibescript-r2\\canonical\\sparql-element-revision.log",
+      "bytes": 373,
+      "sha256": "91481948cf1b08bc3e481ebddd38a76084d5374090d0bd64cdd22a3c8d202d8b",
+      "claimed": "91481948cf1b08bc3e481ebddd38a76084d5374090d0bd64cdd22a3c8d202d8b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-actions-vibescript-r2\\canonical\\sparql-element-sections.log",
+      "bytes": 4578,
+      "sha256": "63ff370c6f1ee42216c65ab84542416791fcea0fbf82a405b939518bd268ca5e",
+      "claimed": "63ff370c6f1ee42216c65ab84542416791fcea0fbf82a405b939518bd268ca5e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-actions-vibescript-r2\\canonical\\sparql-element-triples.log",
+      "bytes": 48831,
+      "sha256": "1e2e2bbae1501eb0950f71400599fe3e096ae9de4c16f6c187ce32175add2d3f",
+      "claimed": "1e2e2bbae1501eb0950f71400599fe3e096ae9de4c16f6c187ce32175add2d3f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-actions-vibescript-r2\\canonical\\sparql-literature-unadmitted.log",
+      "bytes": 196,
+      "sha256": "082b2b2e0f32ac9ab5ffa02ccad4a6560a2604c099249806e594068d5fe69d1f",
+      "claimed": "082b2b2e0f32ac9ab5ffa02ccad4a6560a2604c099249806e594068d5fe69d1f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-actions-vibescript-r2\\canonical\\sparql-typed-vibescript-selective-surface-highlight-cutaway-and-literature-query-action-envelope-skl2-cavities.log",
+      "bytes": 1155,
+      "sha256": "5e6b886ad942a43074c114e4577b124edf988bf634ada0ba7a756bc83150f0c4",
+      "claimed": "5e6b886ad942a43074c114e4577b124edf988bf634ada0ba7a756bc83150f0c4"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-actions-vibescript-r2\\canonical\\sparql-typed-vibescript-selective-surface-highlight-cutaway-and-literature-query-action-envelope-skl2-masks.log",
+      "bytes": 462,
+      "sha256": "2dc92fb9b38c42e01a6f0696de1997d951f2b5a42050ed5adb3f7df0fa27297c",
+      "claimed": "2dc92fb9b38c42e01a6f0696de1997d951f2b5a42050ed5adb3f7df0fa27297c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-actions-vibescript-r2\\canonical\\sparql-typed-vibescript-selective-surface-highlight-cutaway-and-literature-query-action-envelope-skl2-revision.log",
+      "bytes": 460,
+      "sha256": "c11897f831150beef81371f8fec02ed6dccd1d167cff6b8380fd7a968b25863d",
+      "claimed": "c11897f831150beef81371f8fec02ed6dccd1d167cff6b8380fd7a968b25863d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-actions-vibescript-r2\\canonical\\sparql-typed-vibescript-selective-surface-highlight-cutaway-and-literature-query-action-envelope-skl2-sections.log",
+      "bytes": 4665,
+      "sha256": "51b1c6fee7730e900058e224655b40966c446a2c9a3baf5cc52359230c6fb980",
+      "claimed": "51b1c6fee7730e900058e224655b40966c446a2c9a3baf5cc52359230c6fb980"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-actions-vibescript-r2\\canonical\\sparql-typed-vibescript-selective-surface-highlight-cutaway-and-literature-query-action-envelope-skl2-triples.log",
+      "bytes": 48918,
+      "sha256": "d5850a95894ca0ab43e03d3bee940b6aaa16f0f4afe099fb9059321b0f921586",
+      "claimed": "d5850a95894ca0ab43e03d3bee940b6aaa16f0f4afe099fb9059321b0f921586"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-actions-vibescript-r2\\canonical\\species.md",
+      "bytes": 1808,
+      "sha256": "0b765ab7985288bb1ceb81120d6b1c052cba277e9d731ad4b2fdc4866edd8171",
+      "claimed": "0b765ab7985288bb1ceb81120d6b1c052cba277e9d731ad4b2fdc4866edd8171"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-actions-vibescript-r2\\canonical\\strict\\typed-vibescript-selective-surface-highlight-cutaway-and-literature-query-action-envelope-skl2.hmc",
+      "bytes": 3630735,
+      "sha256": "9d9e57aa95b3043815df4f36f293ac48663196a81b67cf227c7d6058dc2d5576",
+      "claimed": "9d9e57aa95b3043815df4f36f293ac48663196a81b67cf227c7d6058dc2d5576"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-actions-vibescript-r2\\canonical\\typed-vibescript-selective-surface-highlight-cutaway-and-literature-query-action-envelope-skl2.hmc",
+      "bytes": 3630735,
+      "sha256": "9d9e57aa95b3043815df4f36f293ac48663196a81b67cf227c7d6058dc2d5576",
+      "claimed": "9d9e57aa95b3043815df4f36f293ac48663196a81b67cf227c7d6058dc2d5576"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-actions-vibescript-r2\\canonical\\typed-vibescript-selective-surface-highlight-cutaway-and-literature-query-action-envelope-skl2.n3",
+      "bytes": 18539,
+      "sha256": "ac4b2b4a179fc62ae4bf770e494612a241727a1ffad1dee69126a8b427c72fef",
+      "claimed": "ac4b2b4a179fc62ae4bf770e494612a241727a1ffad1dee69126a8b427c72fef"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-actions-vibescript-r2\\canonical\\typed-vibescript-selective-surface-highlight-cutaway-and-literature-query-action-envelope-skl2.q42",
+      "bytes": 8948,
+      "sha256": "9e0eed0e8dcb852b2625a5eef826ba8c0bc725da582042f6eadad830a2701bbd",
+      "claimed": "9e0eed0e8dcb852b2625a5eef826ba8c0bc725da582042f6eadad830a2701bbd"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-actions-vibescript-r2\\canonical\\uberon-0001174-label.log",
+      "bytes": 238,
+      "sha256": "c38e15d455509ab6da08b324ed4e1da53526fb061b5b17eb829f90e6cfb1964d",
+      "claimed": "c38e15d455509ab6da08b324ed4e1da53526fb061b5b17eb829f90e6cfb1964d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-actions-vibescript-r2\\canonical\\uberon-0004913-label.log",
+      "bytes": 254,
+      "sha256": "29235832ca5e10c8ef2c7db278ab67f7018127c1f35d179041bf26ea697e10d2",
+      "claimed": "29235832ca5e10c8ef2c7db278ab67f7018127c1f35d179041bf26ea697e10d2"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-actions-vibescript-r2\\canonical\\uberon-0005244-label.log",
+      "bytes": 288,
+      "sha256": "1739535369aa58e5981b1f93da7120fc29fa994c5ff58bc431363d4147f0109e",
+      "claimed": "1739535369aa58e5981b1f93da7120fc29fa994c5ff58bc431363d4147f0109e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-actions-vibescript-r2\\canonical\\validate.log",
+      "bytes": 7326,
+      "sha256": "c008d0ebe5c20e1f726126244ca4f3bcd2733600feb8bc6ee0b9af310dc7ff63",
+      "claimed": "c008d0ebe5c20e1f726126244ca4f3bcd2733600feb8bc6ee0b9af310dc7ff63"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-actions-vibescript-r2\\canonical\\verify.log",
+      "bytes": 2861,
+      "sha256": "2734da7831a78d65aa3b71807728cde22b46d64bdb612cf63cd5be7c93bd0e6b",
+      "claimed": "2734da7831a78d65aa3b71807728cde22b46d64bdb612cf63cd5be7c93bd0e6b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-actions-vibescript-r2\\runtime-witness.mjs",
+      "bytes": 14280,
+      "sha256": "465c57f944d54fe8f3a0e9bdd4a013d4d9969fab845e48aa21041753098cbf92",
+      "claimed": "465c57f944d54fe8f3a0e9bdd4a013d4d9969fab845e48aa21041753098cbf92"
+    }
+  ],
+  "discovered": [
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-actions-vibescript-r2\\attempt-b\\dissection\\dissection.hmc",
+      "bytes": 136445,
+      "sha256": "124a72a4f12a63d1b6a42ac910182687823efff1813023407e6a14167d090a71"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-actions-vibescript-r2\\attempt-b\\geometry\\geometry.hmc",
+      "bytes": 359831,
+      "sha256": "3eee98087ae0ceaefea1235d13f8c84f25206bf517198c486b2948a3025508c4"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-actions-vibescript-r2\\attempt-b\\typed-descriptors-b\\descriptors.hmc",
+      "bytes": 503276,
+      "sha256": "22403ed547ea54b129bb3082f925ac90b99899febd7049cb8aa3474f8b99aa57"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-actions-vibescript-r2\\attempt-b\\fields\\bronchus\\field.hmc",
+      "bytes": 378440,
+      "sha256": "770373986ab3a1189fc8e480be05bbb9cf7b0ff531c72a2560fc35f249744cf7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-actions-vibescript-r2\\attempt-b\\fields\\duct\\field.hmc",
+      "bytes": 497213,
+      "sha256": "e537a78075b4894822fba9a6fa7a88a36dd2d0e71ba84cc5b95768353394911c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-actions-vibescript-r2\\attempt-b\\fields\\whole\\field.hmc",
+      "bytes": 710736,
+      "sha256": "078387cc25c288df7867a4be9b108f7c92f15043172c7e80fe880f36a316c30a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-actions-vibescript-r2\\attempt-a\\coronal-plane-scan\\scan.hmc",
+      "bytes": 316027,
+      "sha256": "05bfab806ed7163a759484dc2ad42245d6aa8f9faa19cbb34a4d2734bc7ad0d0"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-actions-vibescript-r2\\attempt-a\\geometry\\geometry.hmc",
+      "bytes": 343447,
+      "sha256": "c86aa30010e0a2648dd235635b9318081300d1c5b94118f2e41109e85a3ab3ba"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-actions-vibescript-r2\\attempt-a\\typed-descriptors\\descriptors.hmc",
+      "bytes": 490979,
+      "sha256": "fe3acf5177e8f41274fda1fe0b0b4b2a36a25ef2575e2410866e24741f4ef92c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-actions-vibescript-r2\\attempt-a\\typed-descriptors-b\\descriptors.hmc",
+      "bytes": 490984,
+      "sha256": "404cbd1af216d4841725e775cba35a83249619bbee09be9f84bc742ef278b148"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-actions-vibescript-r2\\attempt-a\\fields\\bronchus\\field.hmc",
+      "bytes": 378440,
+      "sha256": "770373986ab3a1189fc8e480be05bbb9cf7b0ff531c72a2560fc35f249744cf7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-actions-vibescript-r2\\attempt-a\\fields\\duct\\field.hmc",
+      "bytes": 480836,
+      "sha256": "6b3fab48f7d6027c3a8d9154020d4eaaa60ce48dc4e9943e5d88d9ab6b220fe8"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-actions-vibescript-r2\\attempt-a\\fields\\whole\\field.hmc",
+      "bytes": 698446,
+      "sha256": "d267cd5f06ad624c17084346a4ad9640a99748d79d2a6e7b4de3b90c31066a27"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-actions-vibescript-r2\\canonical\\strict\\export\\bronchus-section-source.10d",
+      "bytes": 199936,
+      "sha256": "d39d714af9befefef49c5d7120fe33d4da32ed0f8507c9fd229e4f9a24479635"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-actions-vibescript-r2\\canonical\\strict\\export\\duct-section-source.10d",
+      "bytes": 264064,
+      "sha256": "a42662cc68ea969a4ce2b39ca511eb4dbdffd652de4a51d8b7731a9af1ea8c8d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-actions-vibescript-r2\\canonical\\strict\\export\\typed-vibescript-selective-surface-highlight-cutaway-and-literature-query-action-envelope-skl2.10d",
+      "bytes": 301760,
+      "sha256": "1cc759b718153f24de454480280b6847595d622b7986a0ac5703e731308252a4"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-actions-vibescript-r2\\canonical\\strict\\export\\dissection\\axial-compound-control.10d",
+      "bytes": 78336,
+      "sha256": "9cf2a34c0f719707c2e19ca9f6d738f216293d6ec1f8bb60299cc87278f30638"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-actions-vibescript-r2\\attempt-b\\action-execution\\bronchus-section-source.10d",
+      "bytes": 199936,
+      "sha256": "d39d714af9befefef49c5d7120fe33d4da32ed0f8507c9fd229e4f9a24479635"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-actions-vibescript-r2\\attempt-b\\action-execution\\duct-section-source.10d",
+      "bytes": 264064,
+      "sha256": "a42662cc68ea969a4ce2b39ca511eb4dbdffd652de4a51d8b7731a9af1ea8c8d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-actions-vibescript-r2\\attempt-a\\action-execution\\bronchus-section-source.10d",
+      "bytes": 199936,
+      "sha256": "d39d714af9befefef49c5d7120fe33d4da32ed0f8507c9fd229e4f9a24479635"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-actions-vibescript-r2\\attempt-a\\action-execution\\duct-section-source.10d",
+      "bytes": 253952,
+      "sha256": "ca6a3bbb2d1e399641cddc24e088e4a6336a1e6c64a749e4f75ad14fdfe20f54"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-actions-vibescript-r2\\attempt-a\\geometry\\export\\bronchus.10d",
+      "bytes": 50240,
+      "sha256": "de2d888bd00de55c057c61a306d44afbf0c9e811bd34bc68a619be16bf28893f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-actions-vibescript-r2\\attempt-a\\geometry\\export\\duct-void.10d",
+      "bytes": 35392,
+      "sha256": "cfcf57d54760e6077fc16968b1096785b5150011ad8b0eede86fd81e6da5f7bb"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-actions-vibescript-r2\\attempt-a\\geometry\\export\\duct.10d",
+      "bytes": 73088,
+      "sha256": "640f8109d7cd456cf871c36b4430bffd7b19ba439016d806fa88c27c70aecf35"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-actions-vibescript-r2\\attempt-a\\geometry\\export\\whole.10d",
+      "bytes": 117888,
+      "sha256": "733c282440f12a69cca4fa9071e9d62f577e11f603566a270687df43b3e4e802"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-actions-vibescript-r2\\attempt-a\\fields\\whole\\export\\typed-vibescript-selective-surface-highlight-cutaway-and-literature-query-action-envelope-skl2.10d",
+      "bytes": 293952,
+      "sha256": "8dd47acdbabdbd27397ca2e0ef90148a76a3ffb0db7cabad07ccda02e76d7ace"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-actions-vibescript-r2\\attempt-a\\fields\\duct\\export\\duct-section-source.10d",
+      "bytes": 253952,
+      "sha256": "ca6a3bbb2d1e399641cddc24e088e4a6336a1e6c64a749e4f75ad14fdfe20f54"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-actions-vibescript-r2\\attempt-a\\fields\\bronchus\\export\\bronchus-section-source.10d",
+      "bytes": 199936,
+      "sha256": "d39d714af9befefef49c5d7120fe33d4da32ed0f8507c9fd229e4f9a24479635"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-actions-vibescript-r2\\canonical\\strict\\export\\element.q42",
+      "bytes": 8948,
+      "sha256": "242935110b250e3183c1389f2ff2a3fd986cf864939f2df0ab6eeafc1c08710b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-actions-vibescript-r2\\canonical\\strict\\export\\literature.q42",
+      "bytes": 3129,
+      "sha256": "b567f17765598a08cf7f10d9efc36fec231fdc55276d61abb6aac1b06bbc15d2"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-actions-vibescript-r2\\canonical\\strict\\export\\typed-vibescript-selective-surface-highlight-cutaway-and-literature-query-action-envelope-skl2.q42",
+      "bytes": 8948,
+      "sha256": "9e0eed0e8dcb852b2625a5eef826ba8c0bc725da582042f6eadad830a2701bbd"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-actions-vibescript-r2\\attempt-b\\action-execution\\literature.q42",
+      "bytes": 3129,
+      "sha256": "b567f17765598a08cf7f10d9efc36fec231fdc55276d61abb6aac1b06bbc15d2"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-actions-vibescript-r2\\attempt-a\\action-execution\\literature.q42",
+      "bytes": 3129,
+      "sha256": "c6d8a4c466f85aeed829be45eccc628f9cf86669ad712f160d7e3aa393c2f5ad"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-actions-vibescript-r2\\attempt-a\\superseded-canonical\\literature.q42",
+      "bytes": 3129,
+      "sha256": "c6d8a4c466f85aeed829be45eccc628f9cf86669ad712f160d7e3aa393c2f5ad"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-actions-vibescript-r2\\canonical\\strict\\export\\controls\\exact-coronal-open-sleeve.json",
+      "bytes": 954,
+      "sha256": "841b8222dc4b28c1ad319b17c06ce9edf005832065a05f228e3df3509a26af59"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-actions-vibescript-r2\\canonical\\strict\\export\\sections\\coronal-selective-bronchial-accent-oblique.json",
+      "bytes": 1296,
+      "sha256": "587c578f1de0118c2965326cc930506a156f8ae030b537d0b1ca09a71405bcae"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-actions-vibescript-r2\\attempt-b\\action-execution\\sections\\coronal-selective-bronchial-accent-oblique.json",
+      "bytes": 1296,
+      "sha256": "587c578f1de0118c2965326cc930506a156f8ae030b537d0b1ca09a71405bcae"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-actions-vibescript-r2\\attempt-a\\typed-descriptors-b\\export\\sections\\coronal-selective-bronchial-accent-oblique.json",
+      "bytes": 1296,
+      "sha256": "587c578f1de0118c2965326cc930506a156f8ae030b537d0b1ca09a71405bcae"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-actions-vibescript-r2\\attempt-a\\action-execution\\sections\\coronal-selective-bronchial-accent-oblique.json",
+      "bytes": 1296,
+      "sha256": "587c578f1de0118c2965326cc930506a156f8ae030b537d0b1ca09a71405bcae"
+    }
+  ],
+  "mismatches": [],
+  "verdict": "MATCH",
+  "copyright": "Copyright (c) 2026 Timothy Charles Holborn",
+  "license": "CC BY-NC-ND 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+}
